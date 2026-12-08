@@ -1,0 +1,79 @@
+[
+  {
+    "layout": "affine",
+    "edges": 0,
+    "matrix_sha256": "8b769e1d42095fee49cf75b972dac5dccee00dda3a412c5edf071c7805cb2f4a",
+    "five_sets_checked": 1712304,
+    "seconds": 12.506720330999997,
+    "forbidden_checked": 19193,
+    "authorized_checked": 193860,
+    "symbols": 48,
+    "max": 1
+  },
+  {
+    "layout": "affine",
+    "edges": 4,
+    "matrix_sha256": "f0c6e973718ba51cefbfb351d19945b17d343b376ca6fea0d0c1d790036b7af6",
+    "five_sets_checked": 1712304,
+    "seconds": 37.21638417600025,
+    "forbidden_checked": 19369,
+    "authorized_checked": 193684,
+    "symbols": 76,
+    "max": 3
+  },
+  {
+    "layout": "affine",
+    "edges": 8,
+    "matrix_sha256": "b46cbafe94eff01f458c0830354fb64cca4a8b8ee382d129d2f87d5d59ad7cc0",
+    "five_sets_checked": 1712304,
+    "seconds": 75.1705324919999,
+    "forbidden_checked": 19545,
+    "authorized_checked": 193508,
+    "symbols": 100,
+    "max": 3
+  },
+  {
+    "layout": "affine",
+    "edges": 12,
+    "matrix_sha256": "300b3696bbba3ae8443d2e8ba4070b262c9adb36a6852519acb195c7fec34181",
+    "five_sets_checked": 1712304,
+    "seconds": 132.97504433699987,
+    "forbidden_checked": 19721,
+    "authorized_checked": 193332,
+    "symbols": 124,
+    "max": 3
+  },
+  {
+    "layout": "exact",
+    "edges": 4,
+    "matrix_sha256": "df983ca810ec2a2879e2b3b63d984e4b411c79f69b448c8015db1ddd62f1f360",
+    "five_sets_checked": 0,
+    "seconds": 19.14139504900004,
+    "forbidden_checked": 19369,
+    "authorized_checked": 193684,
+    "symbols": 72,
+    "max": 3
+  },
+  {
+    "layout": "exact",
+    "edges": 8,
+    "matrix_sha256": "527d09c37d2db2b0f7eac561b0a468a6e6e03c2cfd5b2ec31e35a6356767422e",
+    "five_sets_checked": 0,
+    "seconds": 27.380685718999757,
+    "forbidden_checked": 19545,
+    "authorized_checked": 193508,
+    "symbols": 92,
+    "max": 3
+  },
+  {
+    "layout": "exact",
+    "edges": 12,
+    "matrix_sha256": "38c65d8f93cbc513a9bcf7d1659ec03672069dadeb7cb0b485b928a2464d869d",
+    "five_sets_checked": 0,
+    "seconds": 71.3858400209997,
+    "forbidden_checked": 19721,
+    "authorized_checked": 193332,
+    "symbols": 112,
+    "max": 3
+  }
+]

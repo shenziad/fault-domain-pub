@@ -1,0 +1,126 @@
+{
+  "state_minors": [
+    120,
+    -1672
+  ],
+  "archived_row_and_policy_checks": [
+    {
+      "blocks": 3,
+      "signers": 33,
+      "rows": 87
+    },
+    {
+      "blocks": 4,
+      "signers": 39,
+      "rows": 103
+    },
+    {
+      "blocks": 5,
+      "signers": 45,
+      "rows": 119
+    },
+    {
+      "blocks": 6,
+      "signers": 51,
+      "rows": 135
+    },
+    {
+      "blocks": 7,
+      "signers": 57,
+      "rows": 151
+    },
+    {
+      "blocks": 8,
+      "signers": 63,
+      "rows": 167
+    },
+    {
+      "blocks": 9,
+      "signers": 69,
+      "rows": 183
+    },
+    {
+      "blocks": 10,
+      "signers": 75,
+      "rows": 199
+    },
+    {
+      "blocks": 11,
+      "signers": 81,
+      "rows": 215
+    },
+    {
+      "blocks": 12,
+      "signers": 87,
+      "rows": 231
+    }
+  ],
+  "fields": {
+    "rational": {
+      "prime": null,
+      "base_views": 1941,
+      "first_decisions": 4450,
+      "first_span_computations": 4443,
+      "inner_decisions": 2845,
+      "inner_span_computations": 1680,
+      "terminal_decisions": 1472,
+      "terminal_span_computations": 1131,
+      "base_active_states": 385,
+      "first_active_states": 119,
+      "second_active_states": 131,
+      "reachable_states": 131,
+      "reachable_by_signers": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          103
+        ]
+      ],
+      "distinct_subspace_pairs": 98
+    },
+    "ristretto255": {
+      "prime": 7237005577332262213973186563042994240857116359379907606001950938285454250989,
+      "base_views": 1941,
+      "first_decisions": 4450,
+      "first_span_computations": 4443,
+      "inner_decisions": 2845,
+      "inner_span_computations": 1680,
+      "terminal_decisions": 1472,
+      "terminal_span_computations": 1131,
+      "base_active_states": 385,
+      "first_active_states": 119,
+      "second_active_states": 131,
+      "reachable_states": 131,
+      "reachable_by_signers": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          103
+        ]
+      ],
+      "distinct_subspace_pairs": 98
+    }
+  }
+}

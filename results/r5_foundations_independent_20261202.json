@@ -1,0 +1,191 @@
+{
+  "cores": {
+    "one_edge": {
+      "widths": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "stored": 13,
+      "authorized_quartets": 7,
+      "groups_by_size": [
+        1,
+        6,
+        15,
+        20,
+        15
+      ],
+      "prime_greater_than": 6209
+    },
+    "two_edge": {
+      "widths": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "stored": 23,
+      "authorized_quartets": 98,
+      "groups_by_size": [
+        1,
+        9,
+        36,
+        84,
+        126
+      ],
+      "prime_greater_than": 5100591
+    },
+    "two_edge_saturated": {
+      "widths": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "stored": 23,
+      "authorized_quartets": 98,
+      "groups_by_size": [
+        1,
+        9,
+        36,
+        84,
+        126
+      ],
+      "prime_greater_than": 16527806
+    },
+    "three_edge": {
+      "widths": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "stored": 32,
+      "authorized_quartets": 435,
+      "groups_by_size": [
+        1,
+        12,
+        66,
+        220,
+        495
+      ],
+      "prime_greater_than": 2675361360
+    },
+    "four_edge": {
+      "widths": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      "stored": 39,
+      "authorized_quartets": 1261,
+      "groups_by_size": [
+        1,
+        15,
+        105,
+        455,
+        1365
+      ],
+      "prime_greater_than": 265082752350194270110642
+    }
+  },
+  "indexed_inequalities": {
+    "disjoint/9/max/shannon": {
+      "proved": "1",
+      "terms": 332
+    },
+    "disjoint/9/total/shannon": {
+      "proved": "9",
+      "terms": 327
+    },
+    "pair/9/max/shannon": {
+      "proved": "3/2",
+      "terms": 12
+    },
+    "pair/9/total/shannon": {
+      "proved": "27/2",
+      "terms": 133
+    },
+    "transversal/9/max/shannon": {
+      "proved": "3/2",
+      "terms": 23
+    },
+    "transversal/9/total/shannon": {
+      "proved": "27/2",
+      "terms": 180
+    },
+    "pair/9/max/ingleton": {
+      "proved": "20/13",
+      "terms": 128
+    },
+    "pair/9/max/zhang_yeung": {
+      "proved": "92/61",
+      "terms": 239
+    },
+    "pair/9/total/ingleton": {
+      "proved": "41/3",
+      "terms": 210
+    },
+    "pair/9/total/zhang_yeung": {
+      "proved": "230/17",
+      "terms": 200
+    },
+    "transversal/9/max/ingleton": {
+      "proved": "3/2",
+      "terms": 25
+    },
+    "transversal/9/max/zhang_yeung": {
+      "proved": "3/2",
+      "terms": 12
+    },
+    "transversal/9/total/ingleton": {
+      "proved": "27/2",
+      "terms": 228
+    },
+    "transversal/9/total/zhang_yeung": {
+      "proved": "27/2",
+      "terms": 195
+    },
+    "pair/7/four_light_contradiction/zhang_yeung": {
+      "proved": "1",
+      "terms": 33
+    },
+    "exterior_projection/8/contradiction/ingleton": {
+      "proved": "1",
+      "terms": 39
+    }
+  }
+}

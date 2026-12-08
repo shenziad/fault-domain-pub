@@ -1,0 +1,482 @@
+{
+  "rational": {
+    "field_prime": null,
+    "state_determinant": 120,
+    "separation_determinant": -1672,
+    "lift_denominator": 108,
+    "min_repeated_layout_modules": 3,
+    "max_representative_modules": 12,
+    "prime_greater_than_for_integer_minor_transfer": 282583379258504352738218848570084502564020232238659641291416329832307041376798603276856649794212027913195154658286108165679903398637809848070452853302552016397087372805417659477166280597632571510338484804374228630732353678329309439523427355513653557616102669137015248089923911773884416000000000000,
+    "total_groups_checked": 532163,
+    "total_rank_differences": 37068,
+    "representatives": [
+      {
+        "modules": 3,
+        "types_by_holders_and_rank": [
+          [
+            1,
+            1,
+            33
+          ],
+          [
+            2,
+            2,
+            528
+          ],
+          [
+            3,
+            2,
+            21
+          ],
+          [
+            3,
+            3,
+            5435
+          ],
+          [
+            4,
+            3,
+            620
+          ],
+          [
+            4,
+            4,
+            40300
+          ]
+        ],
+        "groups_checked": 46937,
+        "full_rank_differences": 9766
+      },
+      {
+        "modules": 4,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            234
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            5138
+          ],
+          [
+            4,
+            3,
+            329
+          ],
+          [
+            4,
+            4,
+            59272
+          ]
+        ],
+        "groups_checked": 64974,
+        "full_rank_differences": 8454
+      },
+      {
+        "modules": 5,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            108
+          ],
+          [
+            3,
+            3,
+            4968
+          ],
+          [
+            4,
+            3,
+            177
+          ],
+          [
+            4,
+            4,
+            82218
+          ]
+        ],
+        "groups_checked": 87471,
+        "full_rank_differences": 7845
+      },
+      {
+        "modules": 6,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            36
+          ],
+          [
+            3,
+            3,
+            3960
+          ],
+          [
+            4,
+            3,
+            72
+          ],
+          [
+            4,
+            4,
+            95001
+          ]
+        ],
+        "groups_checked": 99069,
+        "full_rank_differences": 6023
+      },
+      {
+        "modules": 7,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            2268
+          ],
+          [
+            4,
+            3,
+            12
+          ],
+          [
+            4,
+            4,
+            90060
+          ]
+        ],
+        "groups_checked": 92340,
+        "full_rank_differences": 3396
+      },
+      {
+        "modules": 8,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            864
+          ],
+          [
+            4,
+            4,
+            69336
+          ]
+        ],
+        "groups_checked": 70200,
+        "full_rank_differences": 1260
+      },
+      {
+        "modules": 9,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            216
+          ],
+          [
+            4,
+            4,
+            43092
+          ]
+        ],
+        "groups_checked": 43308,
+        "full_rank_differences": 324
+      },
+      {
+        "modules": 10,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            20088
+          ]
+        ],
+        "groups_checked": 20088,
+        "full_rank_differences": 0
+      },
+      {
+        "modules": 11,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            6480
+          ]
+        ],
+        "groups_checked": 6480,
+        "full_rank_differences": 0
+      },
+      {
+        "modules": 12,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            1296
+          ]
+        ],
+        "groups_checked": 1296,
+        "full_rank_differences": 0
+      }
+    ]
+  },
+  "ristretto": {
+    "field_prime": 7237005577332262213973186563042994240857116359379907606001950938285454250989,
+    "state_determinant": 120,
+    "separation_determinant": -1672,
+    "lift_denominator": 108,
+    "min_repeated_layout_modules": 3,
+    "max_representative_modules": 12,
+    "prime_greater_than_for_integer_minor_transfer": 282583379258504352738218848570084502564020232238659641291416329832307041376798603276856649794212027913195154658286108165679903398637809848070452853302552016397087372805417659477166280597632571510338484804374228630732353678329309439523427355513653557616102669137015248089923911773884416000000000000,
+    "total_groups_checked": 532163,
+    "total_rank_differences": 37068,
+    "representatives": [
+      {
+        "modules": 3,
+        "types_by_holders_and_rank": [
+          [
+            1,
+            1,
+            33
+          ],
+          [
+            2,
+            2,
+            528
+          ],
+          [
+            3,
+            2,
+            21
+          ],
+          [
+            3,
+            3,
+            5435
+          ],
+          [
+            4,
+            3,
+            620
+          ],
+          [
+            4,
+            4,
+            40300
+          ]
+        ],
+        "groups_checked": 46937,
+        "full_rank_differences": 9766
+      },
+      {
+        "modules": 4,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            234
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            5138
+          ],
+          [
+            4,
+            3,
+            329
+          ],
+          [
+            4,
+            4,
+            59272
+          ]
+        ],
+        "groups_checked": 64974,
+        "full_rank_differences": 8454
+      },
+      {
+        "modules": 5,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            108
+          ],
+          [
+            3,
+            3,
+            4968
+          ],
+          [
+            4,
+            3,
+            177
+          ],
+          [
+            4,
+            4,
+            82218
+          ]
+        ],
+        "groups_checked": 87471,
+        "full_rank_differences": 7845
+      },
+      {
+        "modules": 6,
+        "types_by_holders_and_rank": [
+          [
+            2,
+            2,
+            36
+          ],
+          [
+            3,
+            3,
+            3960
+          ],
+          [
+            4,
+            3,
+            72
+          ],
+          [
+            4,
+            4,
+            95001
+          ]
+        ],
+        "groups_checked": 99069,
+        "full_rank_differences": 6023
+      },
+      {
+        "modules": 7,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            2268
+          ],
+          [
+            4,
+            3,
+            12
+          ],
+          [
+            4,
+            4,
+            90060
+          ]
+        ],
+        "groups_checked": 92340,
+        "full_rank_differences": 3396
+      },
+      {
+        "modules": 8,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            864
+          ],
+          [
+            4,
+            4,
+            69336
+          ]
+        ],
+        "groups_checked": 70200,
+        "full_rank_differences": 1260
+      },
+      {
+        "modules": 9,
+        "types_by_holders_and_rank": [
+          [
+            3,
+            3,
+            216
+          ],
+          [
+            4,
+            4,
+            43092
+          ]
+        ],
+        "groups_checked": 43308,
+        "full_rank_differences": 324
+      },
+      {
+        "modules": 10,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            20088
+          ]
+        ],
+        "groups_checked": 20088,
+        "full_rank_differences": 0
+      },
+      {
+        "modules": 11,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            6480
+          ]
+        ],
+        "groups_checked": 6480,
+        "full_rank_differences": 0
+      },
+      {
+        "modules": 12,
+        "types_by_holders_and_rank": [
+          [
+            4,
+            4,
+            1296
+          ]
+        ],
+        "groups_checked": 1296,
+        "full_rank_differences": 0
+      }
+    ]
+  },
+  "examples": {
+    "field_prime": 7237005577332262213973186563042994240857116359379907606001950938285454250989,
+    "projector_seed": 2301,
+    "examples": [
+      {
+        "edges": 9,
+        "participants": 36,
+        "symbols": 86,
+        "max": 3,
+        "forbidden_checked": 8491,
+        "authorized_checked": 58221,
+        "five_sets_checked": 376992
+      },
+      {
+        "edges": 10,
+        "participants": 39,
+        "symbols": 93,
+        "max": 3,
+        "forbidden_checked": 10738,
+        "authorized_checked": 81433,
+        "five_sets_checked": 575757
+      }
+    ]
+  }
+}

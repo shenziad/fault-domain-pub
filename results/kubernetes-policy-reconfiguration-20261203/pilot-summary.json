@@ -1,0 +1,295 @@
+{
+  "safe": 2,
+  "early": 2,
+  "wall_seconds": 12.09651494026184,
+  "cells": [
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "layout": "affine",
+      "n": 1,
+      "elapsed_ms": {
+        "min": 1170.48327,
+        "median": 1170.48327,
+        "max": 1170.48327
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 520.697688,
+          "median": 520.697688,
+          "max": 520.697688
+        },
+        "policy_and_layout": {
+          "min": 2.979098,
+          "median": 2.979098,
+          "max": 2.979098
+        },
+        "old_witness_sign": {
+          "min": 8.546403,
+          "median": 8.546403,
+          "max": 8.546403
+        },
+        "prepare": {
+          "min": 23.231179,
+          "median": 23.231179,
+          "max": 23.231179
+        },
+        "redistribute": {
+          "min": 57.654625,
+          "median": 57.654625,
+          "max": 57.654625
+        },
+        "verify_staged": {
+          "min": 28.434592,
+          "median": 28.434592,
+          "max": 28.434592
+        },
+        "drain_and_erase": {
+          "min": 24.602637,
+          "median": 24.602637,
+          "max": 24.602637
+        },
+        "live_rbac": {
+          "min": 504.122436,
+          "median": 504.122436,
+          "max": 504.122436
+        }
+      },
+      "storage": 76,
+      "staging_storage": 124,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 9344,
+          "median": 9344,
+          "max": 9344
+        },
+        "tls_handshake_bytes": {
+          "min": 575258,
+          "median": 575258,
+          "max": 575258
+        },
+        "tls_data_bytes": {
+          "min": 26640,
+          "median": 26640,
+          "max": 26640
+        },
+        "framed_plaintext_bytes": {
+          "min": 18368,
+          "median": 18368,
+          "max": 18368
+        }
+      },
+      "tls_total_bytes": {
+        "min": 601898,
+        "median": 601898,
+        "max": 601898
+      },
+      "probe_attempts": 15,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 149.252958
+    },
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "layout": "exact",
+      "n": 1,
+      "elapsed_ms": {
+        "min": 1264.889385,
+        "median": 1264.889385,
+        "max": 1264.889385
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 619.649909,
+          "median": 619.649909,
+          "max": 619.649909
+        },
+        "policy_and_layout": {
+          "min": 2.13105,
+          "median": 2.13105,
+          "max": 2.13105
+        },
+        "old_witness_sign": {
+          "min": 7.020796,
+          "median": 7.020796,
+          "max": 7.020796
+        },
+        "prepare": {
+          "min": 22.005463,
+          "median": 22.005463,
+          "max": 22.005463
+        },
+        "redistribute": {
+          "min": 50.343704,
+          "median": 50.343704,
+          "max": 50.343704
+        },
+        "verify_staged": {
+          "min": 27.009423,
+          "median": 27.009423,
+          "max": 27.009423
+        },
+        "drain_and_erase": {
+          "min": 21.676076,
+          "median": 21.676076,
+          "max": 21.676076
+        },
+        "live_rbac": {
+          "min": 514.80439,
+          "median": 514.80439,
+          "max": 514.80439
+        }
+      },
+      "storage": 72,
+      "staging_storage": 120,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 8832,
+          "median": 8832,
+          "max": 8832
+        },
+        "tls_handshake_bytes": {
+          "min": 575254,
+          "median": 575254,
+          "max": 575254
+        },
+        "tls_data_bytes": {
+          "min": 26128,
+          "median": 26128,
+          "max": 26128
+        },
+        "framed_plaintext_bytes": {
+          "min": 17856,
+          "median": 17856,
+          "max": 17856
+        }
+      },
+      "tls_total_bytes": {
+        "min": 601382,
+        "median": 601382,
+        "max": 601382
+      },
+      "probe_attempts": 16,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 153.550046
+    }
+  ],
+  "affine_minus_exact_paired": [
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "n": 1,
+      "elapsed_ms": {
+        "min": -94.406115,
+        "median": -94.406115,
+        "max": -94.406115
+      },
+      "redistribute_ms": {
+        "min": 7.3109210000000004,
+        "median": 7.3109210000000004,
+        "max": 7.3109210000000004
+      },
+      "tls_total_bytes": {
+        "min": 516,
+        "median": 516,
+        "max": 516
+      }
+    }
+  ],
+  "shamir_policy_controls": [
+    {
+      "edges": 0,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 720,
+      "shamir_5_false_rejects": 193860
+    },
+    {
+      "edges": 4,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 896,
+      "shamir_5_false_rejects": 193684
+    }
+  ],
+  "longitudinal_order_controls": [
+    {
+      "layout": "affine",
+      "first_granted_before_edges": 4,
+      "safe": {
+        "visible_rank": 12,
+        "rank_with_target": 13,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 36,
+        "rank_with_target": 36,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "exact",
+      "first_granted_before_edges": 4,
+      "safe": {
+        "visible_rank": 11,
+        "rank_with_target": 12,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 32,
+        "rank_with_target": 32,
+        "recovers_key": true
+      }
+    }
+  ]
+}

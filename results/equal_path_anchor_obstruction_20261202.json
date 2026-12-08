@@ -1,0 +1,226 @@
+{
+  "old_layout_geometry": {
+    "pair_mask_dimension": 4,
+    "paired_domain_mask_dimension": 5,
+    "paired_domain_primary_ranks": [
+      2,
+      2,
+      3
+    ],
+    "mask_basis_order": [
+      "t",
+      "R",
+      "s",
+      "u"
+    ],
+    "previous_anchor_member_discrepancies": [
+      [
+        [
+          "28",
+          "-56"
+        ],
+        [
+          "-28",
+          "56"
+        ],
+        [
+          "-119/2",
+          "119"
+        ],
+        [
+          "21",
+          "-42"
+        ]
+      ],
+      [
+        [
+          "14",
+          "-28"
+        ],
+        [
+          "-28",
+          "56"
+        ],
+        [
+          "-119/2",
+          "119"
+        ],
+        [
+          "21",
+          "-42"
+        ]
+      ]
+    ],
+    "primary_quotient_dual": [
+      [
+        10,
+        0,
+        7,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        7
+      ]
+    ]
+  },
+  "candidate_w_generators": [
+    [
+      0,
+      0,
+      12,
+      0,
+      12,
+      4,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      17,
+      0,
+      0,
+      0
+    ]
+  ],
+  "generic_inconsistent_lift": [
+    {
+      "old_holders": [
+        9,
+        10
+      ],
+      "known_w_match": true,
+      "equation_rank": 2
+    },
+    {
+      "old_holders": [
+        8,
+        12,
+        13
+      ],
+      "known_w_match": false,
+      "equation_rank": 3
+    },
+    {
+      "old_holders": [
+        9,
+        12,
+        13
+      ],
+      "known_w_match": false,
+      "equation_rank": 4
+    }
+  ],
+  "special_inconsistent_lifts": {
+    "-1/2": [
+      {
+        "old_holders": [
+          9,
+          10
+        ],
+        "known_w_match": true,
+        "equation_rank": 2
+      },
+      {
+        "old_holders": [
+          8,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 3
+      },
+      {
+        "old_holders": [
+          10,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 4
+      }
+    ],
+    "-2/19": [
+      {
+        "old_holders": [
+          9,
+          10
+        ],
+        "known_w_match": true,
+        "equation_rank": 2
+      },
+      {
+        "old_holders": [
+          8,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 3
+      },
+      {
+        "old_holders": [
+          9,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 4
+      }
+    ],
+    "556/535": [
+      {
+        "old_holders": [
+          9,
+          10
+        ],
+        "known_w_match": true,
+        "equation_rank": 2
+      },
+      {
+        "old_holders": [
+          8,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 3
+      },
+      {
+        "old_holders": [
+          9,
+          12,
+          13
+        ],
+        "known_w_match": false,
+        "equation_rank": 4
+      }
+    ],
+    "infinity": [
+      {
+        "old_holders": [
+          9,
+          10
+        ],
+        "known_w_match": true,
+        "equation_rank": 2
+      },
+      {
+        "old_holders": [
+          3,
+          4,
+          5
+        ],
+        "known_w_match": false,
+        "equation_rank": 3
+      }
+    ]
+  }
+}

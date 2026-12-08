@@ -1,0 +1,92 @@
+{
+  "prime": "2305843009213693951",
+  "complete_off_tree_sites": 2,
+  "six_edge_path": {
+    "arcs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "discounted_leaves": [
+      0
+    ],
+    "participants": 27,
+    "symbols": 65,
+    "max": 3,
+    "forbidden_checked": 3658,
+    "authorized_checked": 17196,
+    "five_sets_checked": 80730
+  },
+  "three_leaves_at_multiple_depths": {
+    "arcs": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        9,
+        8
+      ]
+    ],
+    "discounted_leaves": [
+      6,
+      7,
+      9
+    ],
+    "participants": 36,
+    "symbols": 88,
+    "max": 3,
+    "forbidden_checked": 8491,
+    "authorized_checked": 58221,
+    "five_sets_checked": 376992
+  }
+}

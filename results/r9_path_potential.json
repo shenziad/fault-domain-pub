@@ -1,0 +1,264 @@
+{
+  "pair_premise_count": 11,
+  "balanced_pairs": 6,
+  "potential_range": [
+    -2,
+    -1,
+    0,
+    1
+  ],
+  "terminal_window_by_parity": [
+    4,
+    3
+  ],
+  "minimum_terminal_costs": [
+    8,
+    5
+  ],
+  "cost_and_all_equality_words_cross_checked": {
+    "4": {
+      "extras": 8,
+      "minimum_words": 3
+    },
+    "5": {
+      "extras": 9,
+      "minimum_words": 1
+    },
+    "6": {
+      "extras": 12,
+      "minimum_words": 4
+    },
+    "7": {
+      "extras": 13,
+      "minimum_words": 1
+    },
+    "8": {
+      "extras": 16,
+      "minimum_words": 5
+    },
+    "9": {
+      "extras": 17,
+      "minimum_words": 1
+    },
+    "10": {
+      "extras": 20,
+      "minimum_words": 6
+    },
+    "11": {
+      "extras": 21,
+      "minimum_words": 1
+    },
+    "12": {
+      "extras": 24,
+      "minimum_words": 7
+    },
+    "13": {
+      "extras": 25,
+      "minimum_words": 1
+    },
+    "14": {
+      "extras": 28,
+      "minimum_words": 8
+    },
+    "15": {
+      "extras": 29,
+      "minimum_words": 1
+    },
+    "16": {
+      "extras": 32,
+      "minimum_words": 9
+    },
+    "17": {
+      "extras": 33,
+      "minimum_words": 1
+    },
+    "18": {
+      "extras": 36,
+      "minimum_words": 10
+    },
+    "19": {
+      "extras": 37,
+      "minimum_words": 1
+    },
+    "20": {
+      "extras": 40,
+      "minimum_words": 11
+    },
+    "21": {
+      "extras": 41,
+      "minimum_words": 1
+    },
+    "22": {
+      "extras": 44,
+      "minimum_words": 12
+    },
+    "23": {
+      "extras": 45,
+      "minimum_words": 1
+    },
+    "24": {
+      "extras": 48,
+      "minimum_words": 13
+    },
+    "25": {
+      "extras": 49,
+      "minimum_words": 1
+    },
+    "26": {
+      "extras": 52,
+      "minimum_words": 14
+    },
+    "27": {
+      "extras": 53,
+      "minimum_words": 1
+    },
+    "28": {
+      "extras": 56,
+      "minimum_words": 15
+    },
+    "29": {
+      "extras": 57,
+      "minimum_words": 1
+    },
+    "30": {
+      "extras": 60,
+      "minimum_words": 16
+    },
+    "31": {
+      "extras": 61,
+      "minimum_words": 1
+    },
+    "32": {
+      "extras": 64,
+      "minimum_words": 17
+    },
+    "33": {
+      "extras": 65,
+      "minimum_words": 1
+    },
+    "34": {
+      "extras": 68,
+      "minimum_words": 18
+    },
+    "35": {
+      "extras": 69,
+      "minimum_words": 1
+    },
+    "36": {
+      "extras": 72,
+      "minimum_words": 19
+    },
+    "37": {
+      "extras": 73,
+      "minimum_words": 1
+    },
+    "38": {
+      "extras": 76,
+      "minimum_words": 20
+    },
+    "39": {
+      "extras": 77,
+      "minimum_words": 1
+    },
+    "40": {
+      "extras": 80,
+      "minimum_words": 21
+    },
+    "41": {
+      "extras": 81,
+      "minimum_words": 1
+    },
+    "42": {
+      "extras": 84,
+      "minimum_words": 22
+    },
+    "43": {
+      "extras": 85,
+      "minimum_words": 1
+    },
+    "44": {
+      "extras": 88,
+      "minimum_words": 23
+    },
+    "45": {
+      "extras": 89,
+      "minimum_words": 1
+    },
+    "46": {
+      "extras": 92,
+      "minimum_words": 24
+    },
+    "47": {
+      "extras": 93,
+      "minimum_words": 1
+    },
+    "48": {
+      "extras": 96,
+      "minimum_words": 25
+    },
+    "49": {
+      "extras": 97,
+      "minimum_words": 1
+    },
+    "50": {
+      "extras": 100,
+      "minimum_words": 26
+    },
+    "51": {
+      "extras": 101,
+      "minimum_words": 1
+    },
+    "52": {
+      "extras": 104,
+      "minimum_words": 27
+    },
+    "53": {
+      "extras": 105,
+      "minimum_words": 1
+    },
+    "54": {
+      "extras": 108,
+      "minimum_words": 28
+    },
+    "55": {
+      "extras": 109,
+      "minimum_words": 1
+    },
+    "56": {
+      "extras": 112,
+      "minimum_words": 29
+    },
+    "57": {
+      "extras": 113,
+      "minimum_words": 1
+    },
+    "58": {
+      "extras": 116,
+      "minimum_words": 30
+    },
+    "59": {
+      "extras": 117,
+      "minimum_words": 1
+    },
+    "60": {
+      "extras": 120,
+      "minimum_words": 31
+    },
+    "61": {
+      "extras": 121,
+      "minimum_words": 1
+    },
+    "62": {
+      "extras": 124,
+      "minimum_words": 32
+    },
+    "63": {
+      "extras": 125,
+      "minimum_words": 1
+    },
+    "64": {
+      "extras": 128,
+      "minimum_words": 33
+    }
+  }
+}

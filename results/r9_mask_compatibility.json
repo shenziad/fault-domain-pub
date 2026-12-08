@@ -1,0 +1,29 @@
+{
+  "forced_mask_intersections": {
+    "single_edge": 2,
+    "consecutive_path_anchors": 2,
+    "internal_path_anchor": 3,
+    "converging_star_hub": 3,
+    "light_destination_anchor": 3
+  },
+  "single_edge_nonnegative_remainder": true,
+  "test_layouts": {
+    "single_edge": {
+      "exact_sequences": 180,
+      "nonzero_release": 56
+    },
+    "two_edge_path": {
+      "exact_sequences": 1170,
+      "nonzero_release": 226
+    },
+    "converging_star": {
+      "exact_sequences": 1170,
+      "nonzero_release": 247
+    },
+    "four_edge_exact": {
+      "exact_sequences": 11025,
+      "nonzero_release": 1385
+    }
+  },
+  "equal_dimensions_incompatible_interface_witness": true
+}

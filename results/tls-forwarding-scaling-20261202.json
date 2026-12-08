@@ -1,0 +1,1044 @@
+{
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.3",
+  "openssl": "OpenSSL 3.0.13 30 Jan 2024",
+  "requested_grid": [
+    [
+      48,
+      8
+    ],
+    [
+      48,
+      32
+    ],
+    [
+      48,
+      128
+    ],
+    [
+      96,
+      8
+    ],
+    [
+      96,
+      32
+    ],
+    [
+      96,
+      128
+    ],
+    [
+      192,
+      32
+    ],
+    [
+      96,
+      512
+    ]
+  ],
+  "completed_cells": [
+    {
+      "raw": {
+        "participants": 48,
+        "keys": 8,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 72,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 278,
+            "data_frames": 188,
+            "tls_connections": 182,
+            "payload_bytes": 71168,
+            "warm_tls_bytes": 86960,
+            "checked_local_observations": 0,
+            "handshake_bytes": 304304,
+            "with_setup_bytes": 391264,
+            "same_key_signature_checks": 48,
+            "draws": [
+              86960,
+              86960,
+              86960,
+              86960,
+              86960
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                11395144,
+                10980502,
+                10875228,
+                10721435,
+                7853101
+              ],
+              "sequential_socket_and_handshake": 190088801
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 255,
+            "data_frames": 184,
+            "tls_connections": 172,
+            "payload_bytes": 65280,
+            "warm_tls_bytes": 80736,
+            "checked_local_observations": 128,
+            "handshake_bytes": 287584,
+            "with_setup_bytes": 368320,
+            "same_key_signature_checks": 48,
+            "draws": [
+              80736,
+              80736,
+              80736,
+              80736,
+              80736
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                10599230,
+                11024893,
+                10610381,
+                9054780,
+                7680023
+              ],
+              "sequential_socket_and_handshake": 179696377
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 247,
+            "data_frames": 197,
+            "tls_connections": 183,
+            "payload_bytes": 63232,
+            "warm_tls_bytes": 79780,
+            "checked_local_observations": 176,
+            "handshake_bytes": 305976,
+            "with_setup_bytes": 385756,
+            "same_key_signature_checks": 48,
+            "draws": [
+              79780,
+              79780,
+              79780,
+              79780,
+              79780
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                11110531,
+                10959673,
+                11184757,
+                8073085,
+                7806635
+              ],
+              "sequential_socket_and_handshake": 191170616
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 10.875228,
+          "sequential_socket_and_handshake_ms": 190.088801,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 10.59923,
+          "sequential_socket_and_handshake_ms": 179.696377,
+          "warm_byte_saving_pct": 7.157313707451706,
+          "with_setup_byte_saving_pct": 5.864071317575858
+        },
+        "more_repairs": {
+          "distribution_median_ms": 10.959673,
+          "sequential_socket_and_handshake_ms": 191.170616,
+          "warm_byte_saving_pct": 8.256669733210675,
+          "with_setup_byte_saving_pct": 1.407745154167006
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 48,
+        "keys": 32,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 72,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 278,
+            "data_frames": 188,
+            "tls_connections": 182,
+            "payload_bytes": 284672,
+            "warm_tls_bytes": 300464,
+            "checked_local_observations": 0,
+            "handshake_bytes": 304304,
+            "with_setup_bytes": 604768,
+            "same_key_signature_checks": 192,
+            "draws": [
+              300464,
+              300464,
+              300464,
+              300464,
+              300464
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                21423127,
+                21170803,
+                21347127,
+                21215625,
+                21110081
+              ],
+              "sequential_socket_and_handshake": 130346031
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 255,
+            "data_frames": 184,
+            "tls_connections": 172,
+            "payload_bytes": 261120,
+            "warm_tls_bytes": 276576,
+            "checked_local_observations": 128,
+            "handshake_bytes": 287584,
+            "with_setup_bytes": 564160,
+            "same_key_signature_checks": 192,
+            "draws": [
+              276576,
+              276576,
+              276576,
+              276576,
+              276576
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                20281047,
+                20662167,
+                20384247,
+                20257053,
+                21131601
+              ],
+              "sequential_socket_and_handshake": 123129928
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 247,
+            "data_frames": 197,
+            "tls_connections": 183,
+            "payload_bytes": 252928,
+            "warm_tls_bytes": 269476,
+            "checked_local_observations": 176,
+            "handshake_bytes": 305976,
+            "with_setup_bytes": 575452,
+            "same_key_signature_checks": 192,
+            "draws": [
+              269476,
+              269476,
+              269476,
+              269476,
+              269476
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                20968347,
+                21142782,
+                20640267,
+                20658851,
+                20547867
+              ],
+              "sequential_socket_and_handshake": 130969572
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 21.215625,
+          "sequential_socket_and_handshake_ms": 130.346031,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 20.384247,
+          "sequential_socket_and_handshake_ms": 123.129928,
+          "warm_byte_saving_pct": 7.950370094254222,
+          "with_setup_byte_saving_pct": 6.7146409862955725
+        },
+        "more_repairs": {
+          "distribution_median_ms": 20.658851,
+          "sequential_socket_and_handshake_ms": 130.969572,
+          "warm_byte_saving_pct": 10.313381969220936,
+          "with_setup_byte_saving_pct": 4.847478702576858
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 48,
+        "keys": 128,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 72,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 278,
+            "data_frames": 188,
+            "tls_connections": 182,
+            "payload_bytes": 1138688,
+            "warm_tls_bytes": 1154480,
+            "checked_local_observations": 0,
+            "handshake_bytes": 304304,
+            "with_setup_bytes": 1458784,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1154480,
+              1154480,
+              1154480,
+              1154480,
+              1154480
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                75423516,
+                80543232,
+                75393692,
+                76138863,
+                74935751
+              ],
+              "sequential_socket_and_handshake": 131254081
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 255,
+            "data_frames": 184,
+            "tls_connections": 172,
+            "payload_bytes": 1044480,
+            "warm_tls_bytes": 1059936,
+            "checked_local_observations": 128,
+            "handshake_bytes": 287584,
+            "with_setup_bytes": 1347520,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1059936,
+              1059936,
+              1059936,
+              1059936,
+              1059936
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                71858889,
+                72205497,
+                71632463,
+                72976574,
+                73564889
+              ],
+              "sequential_socket_and_handshake": 123470022
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 247,
+            "data_frames": 197,
+            "tls_connections": 183,
+            "payload_bytes": 1011712,
+            "warm_tls_bytes": 1028260,
+            "checked_local_observations": 176,
+            "handshake_bytes": 305976,
+            "with_setup_bytes": 1334236,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1028260,
+              1028260,
+              1028260,
+              1028260,
+              1028260
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                73244106,
+                71759226,
+                73327802,
+                73330178,
+                72153603
+              ],
+              "sequential_socket_and_handshake": 131325208
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 75.423516,
+          "sequential_socket_and_handshake_ms": 131.254081,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 72.205497,
+          "sequential_socket_and_handshake_ms": 123.470022,
+          "warm_byte_saving_pct": 8.189314669808056,
+          "with_setup_byte_saving_pct": 7.627174413758309
+        },
+        "more_repairs": {
+          "distribution_median_ms": 73.244106,
+          "sequential_socket_and_handshake_ms": 131.325208,
+          "warm_byte_saving_pct": 10.933060771949277,
+          "with_setup_byte_saving_pct": 8.537795862855635
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 96,
+        "keys": 8,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 120,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 470,
+            "data_frames": 380,
+            "tls_connections": 374,
+            "payload_bytes": 120320,
+            "warm_tls_bytes": 152240,
+            "checked_local_observations": 0,
+            "handshake_bytes": 625328,
+            "with_setup_bytes": 777568,
+            "same_key_signature_checks": 48,
+            "draws": [
+              152240,
+              152240,
+              152240,
+              152240,
+              152240
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                16071938,
+                15683553,
+                15774070,
+                15587937,
+                15169939
+              ],
+              "sequential_socket_and_handshake": 275772142
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 431,
+            "data_frames": 360,
+            "tls_connections": 348,
+            "payload_bytes": 110336,
+            "warm_tls_bytes": 140576,
+            "checked_local_observations": 256,
+            "handshake_bytes": 581856,
+            "with_setup_bytes": 722432,
+            "same_key_signature_checks": 48,
+            "draws": [
+              140576,
+              140576,
+              140576,
+              140576,
+              140576
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                14318463,
+                15499586,
+                14443232,
+                14629344,
+                14152858
+              ],
+              "sequential_socket_and_handshake": 258812418
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 423,
+            "data_frames": 373,
+            "tls_connections": 359,
+            "payload_bytes": 108288,
+            "warm_tls_bytes": 139620,
+            "checked_local_observations": 304,
+            "handshake_bytes": 600248,
+            "with_setup_bytes": 739868,
+            "same_key_signature_checks": 48,
+            "draws": [
+              139620,
+              139620,
+              139620,
+              139620,
+              139620
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                15156353,
+                14755897,
+                16023299,
+                14731512,
+                14764713
+              ],
+              "sequential_socket_and_handshake": 267087464
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 15.683553,
+          "sequential_socket_and_handshake_ms": 275.772142,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 14.443232,
+          "sequential_socket_and_handshake_ms": 258.812418,
+          "warm_byte_saving_pct": 7.661586967945344,
+          "with_setup_byte_saving_pct": 7.090826782995185
+        },
+        "more_repairs": {
+          "distribution_median_ms": 14.764713,
+          "sequential_socket_and_handshake_ms": 267.087464,
+          "warm_byte_saving_pct": 8.289542827115081,
+          "with_setup_byte_saving_pct": 4.848450553520722
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 96,
+        "keys": 32,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 120,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 470,
+            "data_frames": 380,
+            "tls_connections": 374,
+            "payload_bytes": 481280,
+            "warm_tls_bytes": 513200,
+            "checked_local_observations": 0,
+            "handshake_bytes": 625328,
+            "with_setup_bytes": 1138528,
+            "same_key_signature_checks": 192,
+            "draws": [
+              513200,
+              513200,
+              513200,
+              513200,
+              513200
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                39372552,
+                39245083,
+                39145810,
+                39071433,
+                40986957
+              ],
+              "sequential_socket_and_handshake": 277826286
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 431,
+            "data_frames": 360,
+            "tls_connections": 348,
+            "payload_bytes": 441344,
+            "warm_tls_bytes": 471584,
+            "checked_local_observations": 256,
+            "handshake_bytes": 581856,
+            "with_setup_bytes": 1053440,
+            "same_key_signature_checks": 192,
+            "draws": [
+              471584,
+              471584,
+              471584,
+              471584,
+              471584
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                37478807,
+                37409460,
+                37051036,
+                36880010,
+                37763156
+              ],
+              "sequential_socket_and_handshake": 257729410
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 423,
+            "data_frames": 373,
+            "tls_connections": 359,
+            "payload_bytes": 433152,
+            "warm_tls_bytes": 464484,
+            "checked_local_observations": 304,
+            "handshake_bytes": 600248,
+            "with_setup_bytes": 1064732,
+            "same_key_signature_checks": 192,
+            "draws": [
+              464484,
+              464484,
+              464484,
+              464484,
+              464484
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                37849849,
+                37206461,
+                40692897,
+                37226798,
+                38963354
+              ],
+              "sequential_socket_and_handshake": 265847497
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 39.245083,
+          "sequential_socket_and_handshake_ms": 277.826286,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 37.40946,
+          "sequential_socket_and_handshake_ms": 257.72941,
+          "warm_byte_saving_pct": 8.109119251753704,
+          "with_setup_byte_saving_pct": 7.47350965457152
+        },
+        "more_repairs": {
+          "distribution_median_ms": 37.849849,
+          "sequential_socket_and_handshake_ms": 265.847497,
+          "warm_byte_saving_pct": 9.49259547934529,
+          "with_setup_byte_saving_pct": 6.481702689788915
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 96,
+        "keys": 128,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 120,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 470,
+            "data_frames": 380,
+            "tls_connections": 374,
+            "payload_bytes": 1925120,
+            "warm_tls_bytes": 1957040,
+            "checked_local_observations": 0,
+            "handshake_bytes": 625328,
+            "with_setup_bytes": 2582368,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1957040,
+              1957040,
+              1957040,
+              1957040,
+              1957040
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                139863546,
+                138328641,
+                146907774,
+                139167786,
+                140068926
+              ],
+              "sequential_socket_and_handshake": 273570520
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 431,
+            "data_frames": 360,
+            "tls_connections": 348,
+            "payload_bytes": 1765376,
+            "warm_tls_bytes": 1795616,
+            "checked_local_observations": 256,
+            "handshake_bytes": 581856,
+            "with_setup_bytes": 2377472,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1795616,
+              1795616,
+              1795616,
+              1795616,
+              1795616
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                130181478,
+                135931991,
+                129625433,
+                130682728,
+                137470984
+              ],
+              "sequential_socket_and_handshake": 254605641
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 423,
+            "data_frames": 373,
+            "tls_connections": 359,
+            "payload_bytes": 1732608,
+            "warm_tls_bytes": 1763940,
+            "checked_local_observations": 304,
+            "handshake_bytes": 600248,
+            "with_setup_bytes": 2364188,
+            "same_key_signature_checks": 768,
+            "draws": [
+              1763940,
+              1763940,
+              1763940,
+              1763940,
+              1763940
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                131674305,
+                130155810,
+                131653561,
+                131878309,
+                133309798
+              ],
+              "sequential_socket_and_handshake": 262644434
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 139.863546,
+          "sequential_socket_and_handshake_ms": 273.57052,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 130.682728,
+          "sequential_socket_and_handshake_ms": 254.605641,
+          "warm_byte_saving_pct": 8.248375097085392,
+          "with_setup_byte_saving_pct": 7.934422979219069
+        },
+        "more_repairs": {
+          "distribution_median_ms": 131.674305,
+          "sequential_socket_and_handshake_ms": 262.644434,
+          "warm_byte_saving_pct": 9.866941912275685,
+          "with_setup_byte_saving_pct": 8.448834558049045
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 192,
+        "keys": 32,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 216,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 854,
+            "data_frames": 764,
+            "tls_connections": 758,
+            "payload_bytes": 874496,
+            "warm_tls_bytes": 938672,
+            "checked_local_observations": 0,
+            "handshake_bytes": 1267376,
+            "with_setup_bytes": 2206048,
+            "same_key_signature_checks": 192,
+            "draws": [
+              938672,
+              938672,
+              938672,
+              938672,
+              938672
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                77760314,
+                77122810,
+                78031834,
+                78062781,
+                77272588
+              ],
+              "sequential_socket_and_handshake": 559956586
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 783,
+            "data_frames": 712,
+            "tls_connections": 700,
+            "payload_bytes": 801792,
+            "warm_tls_bytes": 861600,
+            "checked_local_observations": 512,
+            "handshake_bytes": 1170400,
+            "with_setup_bytes": 2032000,
+            "same_key_signature_checks": 192,
+            "draws": [
+              861600,
+              861600,
+              861600,
+              861600,
+              861600
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                75667451,
+                72129356,
+                71737505,
+                76870981,
+                72353139
+              ],
+              "sequential_socket_and_handshake": 519415302
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 775,
+            "data_frames": 725,
+            "tls_connections": 711,
+            "payload_bytes": 793600,
+            "warm_tls_bytes": 854500,
+            "checked_local_observations": 560,
+            "handshake_bytes": 1188792,
+            "with_setup_bytes": 2043292,
+            "same_key_signature_checks": 192,
+            "draws": [
+              854500,
+              854500,
+              854500,
+              854500,
+              854500
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                99568693,
+                72606605,
+                72009235,
+                73068576,
+                72296635
+              ],
+              "sequential_socket_and_handshake": 527691490
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 77.760314,
+          "sequential_socket_and_handshake_ms": 559.956586,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 72.353139,
+          "sequential_socket_and_handshake_ms": 519.415302,
+          "warm_byte_saving_pct": 8.210748802563616,
+          "with_setup_byte_saving_pct": 7.889583544873002
+        },
+        "more_repairs": {
+          "distribution_median_ms": 72.606605,
+          "sequential_socket_and_handshake_ms": 527.69149,
+          "warm_byte_saving_pct": 8.967136550360511,
+          "with_setup_byte_saving_pct": 7.377717982564292
+        }
+      }
+    },
+    {
+      "raw": {
+        "participants": 96,
+        "keys": 512,
+        "repetitions": 5,
+        "seed": 270,
+        "policy_transition": "0->1->2->3 to 0->1->2->3->4",
+        "transport": "TCP loopback, mutual TLS 1.3",
+        "source_quorum": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_shares": 120,
+        "peak_shares_per_holder": 3,
+        "exact_output_batches_compared": 6,
+        "layouts": {
+          "direct": {
+            "field_elements_per_key": 470,
+            "data_frames": 380,
+            "tls_connections": 374,
+            "payload_bytes": 7700480,
+            "warm_tls_bytes": 7742740,
+            "checked_local_observations": 0,
+            "handshake_bytes": 625328,
+            "with_setup_bytes": 8368068,
+            "same_key_signature_checks": 3072,
+            "draws": [
+              7742740,
+              7742740,
+              7742740,
+              7742740,
+              7742740
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                542764956,
+                552727257,
+                530254393,
+                539032679,
+                525073712
+              ],
+              "sequential_socket_and_handshake": 269164559
+            }
+          },
+          "shared_links": {
+            "field_elements_per_key": 431,
+            "data_frames": 360,
+            "tls_connections": 348,
+            "payload_bytes": 7061504,
+            "warm_tls_bytes": 7101226,
+            "checked_local_observations": 256,
+            "handshake_bytes": 581856,
+            "with_setup_bytes": 7683082,
+            "same_key_signature_checks": 3072,
+            "draws": [
+              7101226,
+              7101226,
+              7101226,
+              7101226,
+              7101226
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                509698097,
+                506731324,
+                515546128,
+                526042551,
+                529815710
+              ],
+              "sequential_socket_and_handshake": 250743412
+            }
+          },
+          "more_repairs": {
+            "field_elements_per_key": 423,
+            "data_frames": 373,
+            "tls_connections": 359,
+            "payload_bytes": 6930432,
+            "warm_tls_bytes": 6971070,
+            "checked_local_observations": 304,
+            "handshake_bytes": 600248,
+            "with_setup_bytes": 7571318,
+            "same_key_signature_checks": 3072,
+            "draws": [
+              6971070,
+              6971070,
+              6971070,
+              6971070,
+              6971070
+            ],
+            "elapsed_ns": {
+              "distribution_repetitions": [
+                509226844,
+                509508327,
+                520211452,
+                544562589,
+                510870458
+              ],
+              "sequential_socket_and_handshake": 258570775
+            }
+          }
+        }
+      },
+      "summary": {
+        "direct": {
+          "distribution_median_ms": 539.032679,
+          "sequential_socket_and_handshake_ms": 269.164559,
+          "warm_byte_saving_pct": 0.0,
+          "with_setup_byte_saving_pct": 0.0
+        },
+        "shared_links": {
+          "distribution_median_ms": 515.546128,
+          "sequential_socket_and_handshake_ms": 250.743412,
+          "warm_byte_saving_pct": 8.285361512849454,
+          "with_setup_byte_saving_pct": 8.185712640002452
+        },
+        "more_repairs": {
+          "distribution_median_ms": 510.870458,
+          "sequential_socket_and_handshake_ms": 258.570775,
+          "warm_byte_saving_pct": 9.966368494873912,
+          "with_setup_byte_saving_pct": 9.52131364133274
+        }
+      }
+    }
+  ],
+  "timing": "sequential local send/ack and field arithmetic, signature checks outside the distribution timer",
+  "repetitions_after_one_warmup": 5
+}

@@ -1,0 +1,306 @@
+{
+  "two_edge_width_windows": [
+    {
+      "light_site": 0,
+      "shared_anchor_site": 1,
+      "other_branch_site": 1,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            3,
+            4
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            3,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            4,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    },
+    {
+      "light_site": 2,
+      "shared_anchor_site": 2,
+      "other_branch_site": 1,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            3,
+            4
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            3,
+            5
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            4,
+            5
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    }
+  ],
+  "three_edge_width_windows": [
+    {
+      "light_site": 0,
+      "shared_anchor_site": 1,
+      "other_branch_site": 1,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            3,
+            4
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            3,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            4,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    },
+    {
+      "light_site": 3,
+      "shared_anchor_site": 3,
+      "other_branch_site": 2,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            6,
+            7
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            6,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            7,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    }
+  ],
+  "four_edge_width_windows": [
+    {
+      "light_site": 0,
+      "shared_anchor_site": 1,
+      "other_branch_site": 1,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            3,
+            4
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            3,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            4,
+            8
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    },
+    {
+      "light_site": 2,
+      "shared_anchor_site": 2,
+      "other_branch_site": 1,
+      "outer_anchor_shared": true,
+      "outer_anchor_collinear": true,
+      "views": [
+        {
+          "other_branch_view": [
+            3,
+            4
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 3,
+          "mask_intersection_inside_outer_view_rank": 2
+        },
+        {
+          "other_branch_view": [
+            3,
+            5
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 2,
+          "mask_intersection_inside_outer_view_rank": 1
+        },
+        {
+          "other_branch_view": [
+            4,
+            5
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 2,
+          "mask_intersection_inside_outer_view_rank": 1
+        }
+      ]
+    },
+    {
+      "light_site": 2,
+      "shared_anchor_site": 3,
+      "other_branch_site": 3,
+      "outer_anchor_shared": true,
+      "outer_anchor_collinear": true,
+      "views": [
+        {
+          "other_branch_view": [
+            9,
+            10
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 3,
+          "mask_intersection_inside_outer_view_rank": 2
+        },
+        {
+          "other_branch_view": [
+            9,
+            14
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 2,
+          "mask_intersection_inside_outer_view_rank": 1
+        },
+        {
+          "other_branch_view": [
+            10,
+            14
+          ],
+          "mixed_mask_line_rank": 1,
+          "outer_view_repairs": true,
+          "mask_intersection_rank": 2,
+          "mask_intersection_inside_outer_view_rank": 1
+        }
+      ]
+    },
+    {
+      "light_site": 4,
+      "shared_anchor_site": 4,
+      "other_branch_site": 3,
+      "outer_anchor_shared": false,
+      "outer_anchor_collinear": false,
+      "views": [
+        {
+          "other_branch_view": [
+            9,
+            10
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            9,
+            11
+          ],
+          "mixed_mask_line_rank": 1
+        },
+        {
+          "other_branch_view": [
+            10,
+            11
+          ],
+          "mixed_mask_line_rank": 1
+        }
+      ]
+    }
+  ],
+  "heavy_pairs_with_three_dimensional_primary_sum": {
+    "two": [],
+    "three": [
+      {
+        "sites": [
+          1,
+          2
+        ],
+        "joint_mask_rank": 1,
+        "forced_zero_lift_rank": 0
+      }
+    ],
+    "four": [
+      {
+        "sites": [
+          1,
+          3
+        ],
+        "joint_mask_rank": 1,
+        "forced_zero_lift_rank": 0
+      }
+    ]
+  },
+  "four_edge_prepend_obstruction": {
+    "initial_light_pair_mask_rank": 2,
+    "intersection_with_initial_anchor_masks": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "intersection_rank": 1
+  }
+}

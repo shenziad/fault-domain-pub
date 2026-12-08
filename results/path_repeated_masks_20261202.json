@@ -1,0 +1,57 @@
+{
+  "scope": "necessary projected-mask check only, without assigning primary lifts",
+  "instances": [
+    {
+      "edges": 6,
+      "checked_by_size": [
+        21,
+        210,
+        1330,
+        5985
+      ],
+      "required_repairs_by_rank": {
+        "1": 808,
+        "2": 14
+      }
+    },
+    {
+      "edges": 8,
+      "checked_by_size": [
+        27,
+        351,
+        2925,
+        17550
+      ],
+      "required_repairs_by_rank": {
+        "1": 1782,
+        "2": 25
+      }
+    },
+    {
+      "edges": 10,
+      "checked_by_size": [
+        33,
+        528,
+        5456,
+        40920
+      ],
+      "required_repairs_by_rank": {
+        "1": 3288,
+        "2": 37
+      }
+    },
+    {
+      "edges": 14,
+      "checked_by_size": [
+        45,
+        990,
+        14190,
+        148995
+      ],
+      "required_repairs_by_rank": {
+        "1": 8328,
+        "2": 64
+      }
+    }
+  ]
+}

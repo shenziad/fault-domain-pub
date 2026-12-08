@@ -1,0 +1,216 @@
+{
+  "no_optional_outer_line": {
+    "fixed_vector_subsets": 64,
+    "nominal_rank_tests": {
+      "empty": 16,
+      "point": 4,
+      "line": 16,
+      "all": 28
+    },
+    "line_equations_ax_plus_by_equals_c": [
+      [
+        [
+          -1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    "point_equation_systems": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ]
+  },
+  "with_optional_outer_line": {
+    "fixed_vector_subsets": 128,
+    "nominal_rank_tests": {
+      "empty": 32,
+      "point": 6,
+      "line": 28,
+      "all": 62
+    },
+    "line_equations_ax_plus_by_equals_c": [
+      [
+        [
+          -1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    "point_equation_systems": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ]
+  },
+  "fixed_scale": {
+    "patterns": 10,
+    "representatives": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -2
+      ]
+    ]
+  },
+  "free_scale": {
+    "patterns": 5,
+    "representatives": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "families": [
+    {
+      "added_domains": 44,
+      "affected_sites": 45,
+      "copies": 1,
+      "first_tree_lower": 367,
+      "forbidden_quartets_by_site_span": {
+        "2": 6574,
+        "3": 5940
+      },
+      "participants": 141,
+      "proved_gap_lower": 2,
+      "second_tree_upper": 365
+    },
+    {
+      "added_domains": 89,
+      "affected_sites": 90,
+      "copies": 2,
+      "first_tree_lower": 728,
+      "forbidden_quartets_by_site_span": {
+        "2": 25294,
+        "3": 24030
+      },
+      "participants": 276,
+      "proved_gap_lower": 2,
+      "second_tree_upper": 726
+    },
+    {
+      "added_domains": 134,
+      "affected_sites": 135,
+      "copies": 3,
+      "first_tree_lower": 1089,
+      "forbidden_quartets_by_site_span": {
+        "2": 56164,
+        "3": 54270
+      },
+      "participants": 411,
+      "proved_gap_lower": 4,
+      "second_tree_upper": 1085
+    }
+  ],
+  "layouts": {
+    "first_tree": {
+      "authorized_checked": 512,
+      "five_sets_checked": 0,
+      "forbidden_checked": 13680,
+      "max": 3,
+      "participants": 141,
+      "sample_per_large_coalition_size": 512,
+      "symbols": 409
+    },
+    "ordinary_small_tree": {
+      "authorized_checked": 17196,
+      "five_sets_checked": 80730,
+      "forbidden_checked": 3658,
+      "max": 3,
+      "participants": 27,
+      "sample_per_large_coalition_size": null,
+      "symbols": 67
+    },
+    "prime": "2305843009213693951",
+    "second_tree": {
+      "authorized_checked": 512,
+      "five_sets_checked": 0,
+      "forbidden_checked": 13680,
+      "max": 3,
+      "participants": 141,
+      "sample_per_large_coalition_size": 512,
+      "symbols": 365
+    },
+    "small_star_with_four_subdivisions_and_one_short_arm": {
+      "authorized_checked": 58221,
+      "five_sets_checked": 376992,
+      "forbidden_checked": 8491,
+      "max": 3,
+      "participants": 36,
+      "sample_per_large_coalition_size": null,
+      "symbols": 86
+    }
+  },
+  "lower_bound": {
+    "allowed_tight_path_weights": [
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        3,
+        1
+      ]
+    ],
+    "induced_path": [
+      6,
+      5,
+      1,
+      0
+    ],
+    "proved_extras_lower_per_45_site_block": 91,
+    "tight_star_weights_with_incoming_edges": [
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "two_symbol_hub_rank_sum_rows": 13
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "participants": 48,
+  "added_domains": 4,
+  "seed": 270,
+  "keys": 32,
+  "repetitions": 11,
+  "forbidden_quartets": 896,
+  "authorized_quartets": 193684,
+  "withdrawn_quartets": 44,
+  "transport": "tcp",
+  "tls": "TLS 1.3",
+  "local_workload": "sequential links on one host",
+  "python": "3.12.3",
+  "ssl": "OpenSSL 3.0.13 30 Jan 2024",
+  "libsodium": "1.0.18",
+  "records": [
+    {
+      "direction": "add",
+      "batch": 32,
+      "layout": "affine",
+      "old_quorum": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "new_quorum": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "symbols": 76,
+      "peak_symbols_per_key": 3,
+      "rows_per_participant": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "authenticated_connections": 192,
+      "common_handshake_bytes": 321024,
+      "same_public_key_checks": 384,
+      "share_payload_bytes": 311296,
+      "plaintext_with_acks_bytes": 318976,
+      "tls_to_recipients_bytes": 319360,
+      "tls_ack_bytes": 8064,
+      "distribution": {
+        "n": 11,
+        "median_us": 229568.295,
+        "p95_us": 464936.979
+      },
+      "verification": {
+        "n": 11,
+        "median_us": 264703.398,
+        "p95_us": 453176.873
+      },
+      "draws": [
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 188336205,
+          "verification_ns": 267236917
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 176943256,
+          "verification_ns": 195576855
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 154610537,
+          "verification_ns": 181411826
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 275098734,
+          "verification_ns": 254616730
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 245446126,
+          "verification_ns": 252711510
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 233152228,
+          "verification_ns": 296518946
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 220919599,
+          "verification_ns": 234058296
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 464936979,
+          "verification_ns": 453176873
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 207579638,
+          "verification_ns": 264703398
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 229568295,
+          "verification_ns": 279198875
+        },
+        {
+          "share_payload_bytes": 311296,
+          "plaintext_with_acks_bytes": 318976,
+          "tls_to_recipients_bytes": 319360,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 238203238,
+          "verification_ns": 281877809
+        }
+      ]
+    },
+    {
+      "direction": "add",
+      "batch": 32,
+      "layout": "optimal",
+      "old_quorum": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "new_quorum": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "symbols": 72,
+      "peak_symbols_per_key": 3,
+      "rows_per_participant": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "authenticated_connections": 192,
+      "common_handshake_bytes": 321024,
+      "same_public_key_checks": 384,
+      "share_payload_bytes": 294912,
+      "plaintext_with_acks_bytes": 302592,
+      "tls_to_recipients_bytes": 302976,
+      "tls_ack_bytes": 8064,
+      "distribution": {
+        "n": 11,
+        "median_us": 156671.458,
+        "p95_us": 313354.389
+      },
+      "verification": {
+        "n": 11,
+        "median_us": 261205.918,
+        "p95_us": 533953.493
+      },
+      "draws": [
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 124994216,
+          "verification_ns": 251799612
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 149571495,
+          "verification_ns": 259502145
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 189991858,
+          "verification_ns": 274345510
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 313354389,
+          "verification_ns": 533953493
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 153362913,
+          "verification_ns": 259713540
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 180668630,
+          "verification_ns": 261205918
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 134762493,
+          "verification_ns": 320509154
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 156671458,
+          "verification_ns": 239627250
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 196864949,
+          "verification_ns": 257297296
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 165972826,
+          "verification_ns": 264801087
+        },
+        {
+          "share_payload_bytes": 294912,
+          "plaintext_with_acks_bytes": 302592,
+          "tls_to_recipients_bytes": 302976,
+          "tls_ack_bytes": 8064,
+          "distribution_ns": 152628966,
+          "verification_ns": 513014437
+        }
+      ]
+    }
+  ]
+}

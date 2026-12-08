@@ -1,0 +1,1461 @@
+{
+  "safe": 120,
+  "early": 6,
+  "wall_seconds": 278.91891288757324,
+  "cells": [
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1162.776095,
+        "median": 1248.140347,
+        "max": 1309.902377
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 510.736652,
+          "median": 550.6472295,
+          "max": 584.02227
+        },
+        "policy_and_layout": {
+          "min": 2.045466,
+          "median": 2.197664,
+          "max": 2.522339
+        },
+        "old_witness_sign": {
+          "min": 7.97058,
+          "median": 9.091548,
+          "max": 13.204153
+        },
+        "prepare": {
+          "min": 21.113139,
+          "median": 22.4618985,
+          "max": 27.378877
+        },
+        "redistribute": {
+          "min": 48.0784,
+          "median": 51.714625999999996,
+          "max": 61.669109
+        },
+        "verify_staged": {
+          "min": 26.784831,
+          "median": 34.9660685,
+          "max": 40.856437
+        },
+        "drain_and_erase": {
+          "min": 21.762878,
+          "median": 24.016382,
+          "max": 25.638282
+        },
+        "live_rbac": {
+          "min": 515.734559,
+          "median": 549.7829865,
+          "max": 575.893121
+        }
+      },
+      "storage": 76,
+      "staging_storage": 124,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 9344,
+          "median": 9344.0,
+          "max": 9344
+        },
+        "tls_handshake_bytes": {
+          "min": 575241,
+          "median": 575253.5,
+          "max": 575275
+        },
+        "tls_data_bytes": {
+          "min": 26640,
+          "median": 26640.0,
+          "max": 26640
+        },
+        "framed_plaintext_bytes": {
+          "min": 18368,
+          "median": 18368.0,
+          "max": 18368
+        }
+      },
+      "tls_total_bytes": {
+        "min": 601881,
+        "median": 601893.5,
+        "max": 601915
+      },
+      "probe_attempts": 158,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 166.651958
+    },
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1214.908297,
+        "median": 1249.0764895,
+        "max": 1339.326891
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 540.523028,
+          "median": 553.5135845,
+          "max": 624.390678
+        },
+        "policy_and_layout": {
+          "min": 1.492382,
+          "median": 1.672056,
+          "max": 1.810907
+        },
+        "old_witness_sign": {
+          "min": 8.245896,
+          "median": 9.2137605,
+          "max": 12.154783
+        },
+        "prepare": {
+          "min": 20.287585,
+          "median": 23.203360500000002,
+          "max": 26.318636
+        },
+        "redistribute": {
+          "min": 49.897502,
+          "median": 51.211597999999995,
+          "max": 56.615775
+        },
+        "verify_staged": {
+          "min": 28.348878,
+          "median": 35.5258005,
+          "max": 40.100419
+        },
+        "drain_and_erase": {
+          "min": 19.058289,
+          "median": 23.875442,
+          "max": 28.476388
+        },
+        "live_rbac": {
+          "min": 501.569475,
+          "median": 553.938608,
+          "max": 565.185512
+        }
+      },
+      "storage": 72,
+      "staging_storage": 120,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 8832,
+          "median": 8832.0,
+          "max": 8832
+        },
+        "tls_handshake_bytes": {
+          "min": 575242,
+          "median": 575265.0,
+          "max": 575287
+        },
+        "tls_data_bytes": {
+          "min": 26128,
+          "median": 26128.0,
+          "max": 26128
+        },
+        "framed_plaintext_bytes": {
+          "min": 17856,
+          "median": 17856.0,
+          "max": 17856
+        }
+      },
+      "tls_total_bytes": {
+        "min": 601370,
+        "median": 601393.0,
+        "max": 601415
+      },
+      "probe_attempts": 160,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 175.394988
+    },
+    {
+      "key_batch": 1,
+      "edges": 8,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1175.375107,
+        "median": 1253.0967055,
+        "max": 1298.948558
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 514.340327,
+          "median": 555.9508900000001,
+          "max": 569.664304
+        },
+        "policy_and_layout": {
+          "min": 2.33056,
+          "median": 2.720552,
+          "max": 3.353904
+        },
+        "old_witness_sign": {
+          "min": 8.914798,
+          "median": 9.8869285,
+          "max": 12.262174
+        },
+        "prepare": {
+          "min": 19.981794,
+          "median": 23.301399,
+          "max": 24.202679
+        },
+        "redistribute": {
+          "min": 49.90148,
+          "median": 52.6143665,
+          "max": 57.830726
+        },
+        "verify_staged": {
+          "min": 30.381508,
+          "median": 35.0549355,
+          "max": 41.824304
+        },
+        "drain_and_erase": {
+          "min": 20.872392,
+          "median": 23.763799,
+          "max": 30.812721
+        },
+        "live_rbac": {
+          "min": 517.429222,
+          "median": 551.8495855,
+          "max": 572.98523
+        }
+      },
+      "storage": 100,
+      "staging_storage": 176,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 12416,
+          "median": 12416.0,
+          "max": 12416
+        },
+        "tls_handshake_bytes": {
+          "min": 575247,
+          "median": 575256.0,
+          "max": 575283
+        },
+        "tls_data_bytes": {
+          "min": 29712,
+          "median": 29712.0,
+          "max": 29712
+        },
+        "framed_plaintext_bytes": {
+          "min": 21440,
+          "median": 21440.0,
+          "max": 21440
+        }
+      },
+      "tls_total_bytes": {
+        "min": 604959,
+        "median": 604968.0,
+        "max": 604995
+      },
+      "probe_attempts": 159,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 168.107408
+    },
+    {
+      "key_batch": 1,
+      "edges": 8,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1162.706762,
+        "median": 1253.8555314999999,
+        "max": 1295.644344
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 510.195488,
+          "median": 546.491008,
+          "max": 554.267721
+        },
+        "policy_and_layout": {
+          "min": 1.872331,
+          "median": 1.9647839999999999,
+          "max": 2.616685
+        },
+        "old_witness_sign": {
+          "min": 7.93887,
+          "median": 9.1336455,
+          "max": 11.238359
+        },
+        "prepare": {
+          "min": 21.577068,
+          "median": 23.304442,
+          "max": 28.04152
+        },
+        "redistribute": {
+          "min": 47.153211,
+          "median": 51.110986999999994,
+          "max": 56.599665
+        },
+        "verify_staged": {
+          "min": 28.811409,
+          "median": 37.110418,
+          "max": 40.672698
+        },
+        "drain_and_erase": {
+          "min": 21.285777,
+          "median": 24.138162,
+          "max": 25.476804
+        },
+        "live_rbac": {
+          "min": 519.278449,
+          "median": 555.5615325,
+          "max": 589.436413
+        }
+      },
+      "storage": 92,
+      "staging_storage": 164,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 11392,
+          "median": 11392.0,
+          "max": 11392
+        },
+        "tls_handshake_bytes": {
+          "min": 575243,
+          "median": 575268.0,
+          "max": 575287
+        },
+        "tls_data_bytes": {
+          "min": 28688,
+          "median": 28688.0,
+          "max": 28688
+        },
+        "framed_plaintext_bytes": {
+          "min": 20416,
+          "median": 20416.0,
+          "max": 20416
+        }
+      },
+      "tls_total_bytes": {
+        "min": 603931,
+        "median": 603956.0,
+        "max": 603975
+      },
+      "probe_attempts": 158,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 177.717169
+    },
+    {
+      "key_batch": 1,
+      "edges": 12,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1172.397626,
+        "median": 1249.822578,
+        "max": 1293.088552
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 512.270115,
+          "median": 543.8908645,
+          "max": 579.220423
+        },
+        "policy_and_layout": {
+          "min": 3.01023,
+          "median": 3.1915765,
+          "max": 4.310504
+        },
+        "old_witness_sign": {
+          "min": 7.629372,
+          "median": 9.70759,
+          "max": 12.225896
+        },
+        "prepare": {
+          "min": 20.003364,
+          "median": 22.422230499999998,
+          "max": 23.693184
+        },
+        "redistribute": {
+          "min": 52.039516,
+          "median": 55.3817395,
+          "max": 67.8176
+        },
+        "verify_staged": {
+          "min": 28.587452,
+          "median": 33.2149515,
+          "max": 36.031553
+        },
+        "drain_and_erase": {
+          "min": 21.198361,
+          "median": 24.302547,
+          "max": 26.342401
+        },
+        "live_rbac": {
+          "min": 519.706091,
+          "median": 555.46142,
+          "max": 571.002854
+        }
+      },
+      "storage": 124,
+      "staging_storage": 224,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 15488,
+          "median": 15488.0,
+          "max": 15488
+        },
+        "tls_handshake_bytes": {
+          "min": 575229,
+          "median": 575258.5,
+          "max": 575271
+        },
+        "tls_data_bytes": {
+          "min": 32784,
+          "median": 32784.0,
+          "max": 32784
+        },
+        "framed_plaintext_bytes": {
+          "min": 24512,
+          "median": 24512.0,
+          "max": 24512
+        }
+      },
+      "tls_total_bytes": {
+        "min": 608013,
+        "median": 608042.5,
+        "max": 608055
+      },
+      "probe_attempts": 161,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 167.876231
+    },
+    {
+      "key_batch": 1,
+      "edges": 12,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1201.135022,
+        "median": 1249.97902,
+        "max": 1284.755185
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 539.92513,
+          "median": 553.3397715,
+          "max": 610.958033
+        },
+        "policy_and_layout": {
+          "min": 2.333355,
+          "median": 2.67725,
+          "max": 4.684964
+        },
+        "old_witness_sign": {
+          "min": 7.49523,
+          "median": 8.3355675,
+          "max": 10.41579
+        },
+        "prepare": {
+          "min": 21.262286,
+          "median": 23.050552500000002,
+          "max": 29.227036
+        },
+        "redistribute": {
+          "min": 48.71327,
+          "median": 51.615663999999995,
+          "max": 58.712276
+        },
+        "verify_staged": {
+          "min": 30.29843,
+          "median": 34.190779,
+          "max": 36.385691
+        },
+        "drain_and_erase": {
+          "min": 21.993129,
+          "median": 24.767069499999998,
+          "max": 31.02472
+        },
+        "live_rbac": {
+          "min": 495.242083,
+          "median": 550.8958005,
+          "max": 563.340726
+        }
+      },
+      "storage": 112,
+      "staging_storage": 204,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 384,
+          "median": 384.0,
+          "max": 384
+        },
+        "share_payload_bytes": {
+          "min": 13952,
+          "median": 13952.0,
+          "max": 13952
+        },
+        "tls_handshake_bytes": {
+          "min": 575241,
+          "median": 575251.0,
+          "max": 575272
+        },
+        "tls_data_bytes": {
+          "min": 31248,
+          "median": 31248.0,
+          "max": 31248
+        },
+        "framed_plaintext_bytes": {
+          "min": 22976,
+          "median": 22976.0,
+          "max": 22976
+        }
+      },
+      "tls_total_bytes": {
+        "min": 606489,
+        "median": 606499.0,
+        "max": 606520
+      },
+      "probe_attempts": 161,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 177.917427
+    },
+    {
+      "key_batch": 32,
+      "edges": 4,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1294.074716,
+        "median": 1383.753507,
+        "max": 1392.401739
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 518.88456,
+          "median": 542.1084445,
+          "max": 556.652294
+        },
+        "policy_and_layout": {
+          "min": 1.969464,
+          "median": 2.192014,
+          "max": 2.36384
+        },
+        "old_witness_sign": {
+          "min": 7.331295,
+          "median": 8.142069,
+          "max": 12.273329
+        },
+        "prepare": {
+          "min": 19.262821,
+          "median": 24.263203,
+          "max": 28.400684
+        },
+        "redistribute": {
+          "min": 59.050185,
+          "median": 61.9822985,
+          "max": 77.362889
+        },
+        "verify_staged": {
+          "min": 138.259141,
+          "median": 153.150192,
+          "max": 166.415277
+        },
+        "drain_and_erase": {
+          "min": 21.786605,
+          "median": 23.967372,
+          "max": 26.633774
+        },
+        "live_rbac": {
+          "min": 517.91956,
+          "median": 552.7882165,
+          "max": 582.041913
+        }
+      },
+      "storage": 76,
+      "staging_storage": 124,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 299008,
+          "median": 299008.0,
+          "max": 299008
+        },
+        "tls_handshake_bytes": {
+          "min": 575246,
+          "median": 575260.0,
+          "max": 575268
+        },
+        "tls_data_bytes": {
+          "min": 316304,
+          "median": 316304.0,
+          "max": 316304
+        },
+        "framed_plaintext_bytes": {
+          "min": 308032,
+          "median": 308032.0,
+          "max": 308032
+        }
+      },
+      "tls_total_bytes": {
+        "min": 891550,
+        "median": 891564.0,
+        "max": 891572
+      },
+      "probe_attempts": 169,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 180.899774
+    },
+    {
+      "key_batch": 32,
+      "edges": 4,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1302.740579,
+        "median": 1374.823761,
+        "max": 1398.571185
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 527.604426,
+          "median": 543.3702815,
+          "max": 555.526549
+        },
+        "policy_and_layout": {
+          "min": 1.597778,
+          "median": 1.6860485,
+          "max": 1.730405
+        },
+        "old_witness_sign": {
+          "min": 7.534413,
+          "median": 8.3477255,
+          "max": 10.243447
+        },
+        "prepare": {
+          "min": 21.530751,
+          "median": 24.834405,
+          "max": 27.707437
+        },
+        "redistribute": {
+          "min": 54.241807,
+          "median": 59.2161455,
+          "max": 68.54739
+        },
+        "verify_staged": {
+          "min": 136.963459,
+          "median": 151.711749,
+          "max": 164.887454
+        },
+        "drain_and_erase": {
+          "min": 20.676174,
+          "median": 23.1403345,
+          "max": 32.207198
+        },
+        "live_rbac": {
+          "min": 514.341952,
+          "median": 555.5181775,
+          "max": 572.274511
+        }
+      },
+      "storage": 72,
+      "staging_storage": 120,
+      "staging_peak": 4,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 282624,
+          "median": 282624.0,
+          "max": 282624
+        },
+        "tls_handshake_bytes": {
+          "min": 575234,
+          "median": 575246.5,
+          "max": 575277
+        },
+        "tls_data_bytes": {
+          "min": 299920,
+          "median": 299920.0,
+          "max": 299920
+        },
+        "framed_plaintext_bytes": {
+          "min": 291648,
+          "median": 291648.0,
+          "max": 291648
+        }
+      },
+      "tls_total_bytes": {
+        "min": 875154,
+        "median": 875166.5,
+        "max": 875197
+      },
+      "probe_attempts": 168,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 156.887465
+    },
+    {
+      "key_batch": 32,
+      "edges": 8,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1298.114119,
+        "median": 1380.17211,
+        "max": 1420.882379
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 516.714952,
+          "median": 550.1412715,
+          "max": 554.822615
+        },
+        "policy_and_layout": {
+          "min": 2.529071,
+          "median": 2.694942,
+          "max": 2.844298
+        },
+        "old_witness_sign": {
+          "min": 7.401145,
+          "median": 9.331022,
+          "max": 10.577414
+        },
+        "prepare": {
+          "min": 19.952668,
+          "median": 21.936598,
+          "max": 24.541201
+        },
+        "redistribute": {
+          "min": 62.946103,
+          "median": 69.67925,
+          "max": 78.737557
+        },
+        "verify_staged": {
+          "min": 144.675953,
+          "median": 151.68716799999999,
+          "max": 161.497474
+        },
+        "drain_and_erase": {
+          "min": 22.506486,
+          "median": 27.2344055,
+          "max": 30.750184
+        },
+        "live_rbac": {
+          "min": 508.197844,
+          "median": 551.6586055,
+          "max": 574.833936
+        }
+      },
+      "storage": 100,
+      "staging_storage": 176,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 397312,
+          "median": 397312.0,
+          "max": 397312
+        },
+        "tls_handshake_bytes": {
+          "min": 575239,
+          "median": 575252.5,
+          "max": 575280
+        },
+        "tls_data_bytes": {
+          "min": 414608,
+          "median": 414608.0,
+          "max": 414608
+        },
+        "framed_plaintext_bytes": {
+          "min": 406336,
+          "median": 406336.0,
+          "max": 406336
+        }
+      },
+      "tls_total_bytes": {
+        "min": 989847,
+        "median": 989860.5,
+        "max": 989888
+      },
+      "probe_attempts": 175,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 176.876093
+    },
+    {
+      "key_batch": 32,
+      "edges": 8,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1309.405446,
+        "median": 1382.7727260000001,
+        "max": 1415.154989
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 524.71397,
+          "median": 544.8339695,
+          "max": 559.761324
+        },
+        "policy_and_layout": {
+          "min": 1.845603,
+          "median": 1.95778,
+          "max": 2.22488
+        },
+        "old_witness_sign": {
+          "min": 7.550122,
+          "median": 9.1704275,
+          "max": 13.122369
+        },
+        "prepare": {
+          "min": 21.462099,
+          "median": 22.6859815,
+          "max": 27.737619
+        },
+        "redistribute": {
+          "min": 57.279177,
+          "median": 62.978272000000004,
+          "max": 68.199343
+        },
+        "verify_staged": {
+          "min": 144.340931,
+          "median": 155.68458700000002,
+          "max": 170.686731
+        },
+        "drain_and_erase": {
+          "min": 20.612989,
+          "median": 23.3390265,
+          "max": 32.545089
+        },
+        "live_rbac": {
+          "min": 524.548848,
+          "median": 557.041696,
+          "max": 582.280828
+        }
+      },
+      "storage": 92,
+      "staging_storage": 164,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 364544,
+          "median": 364544.0,
+          "max": 364544
+        },
+        "tls_handshake_bytes": {
+          "min": 575222,
+          "median": 575252.0,
+          "max": 575284
+        },
+        "tls_data_bytes": {
+          "min": 381840,
+          "median": 381840.0,
+          "max": 381840
+        },
+        "framed_plaintext_bytes": {
+          "min": 373568,
+          "median": 373568.0,
+          "max": 373568
+        }
+      },
+      "tls_total_bytes": {
+        "min": 957062,
+        "median": 957092.0,
+        "max": 957124
+      },
+      "probe_attempts": 173,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 172.568942
+    },
+    {
+      "key_batch": 32,
+      "edges": 12,
+      "layout": "affine",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1323.533859,
+        "median": 1398.161257,
+        "max": 1423.232633
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 529.015483,
+          "median": 547.9133525,
+          "max": 566.638735
+        },
+        "policy_and_layout": {
+          "min": 3.019437,
+          "median": 3.3581339999999997,
+          "max": 3.547843
+        },
+        "old_witness_sign": {
+          "min": 8.173483,
+          "median": 9.1101205,
+          "max": 11.355367
+        },
+        "prepare": {
+          "min": 20.651429,
+          "median": 23.953224,
+          "max": 28.204496
+        },
+        "redistribute": {
+          "min": 66.50578,
+          "median": 73.0331195,
+          "max": 77.000731
+        },
+        "verify_staged": {
+          "min": 141.153591,
+          "median": 160.328886,
+          "max": 167.431289
+        },
+        "drain_and_erase": {
+          "min": 20.079422,
+          "median": 24.7740375,
+          "max": 26.770456
+        },
+        "live_rbac": {
+          "min": 529.222276,
+          "median": 558.4136745000001,
+          "max": 576.312606
+        }
+      },
+      "storage": 124,
+      "staging_storage": 224,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 495616,
+          "median": 495616.0,
+          "max": 495616
+        },
+        "tls_handshake_bytes": {
+          "min": 575248,
+          "median": 575257.0,
+          "max": 575284
+        },
+        "tls_data_bytes": {
+          "min": 512912,
+          "median": 512912.0,
+          "max": 512912
+        },
+        "framed_plaintext_bytes": {
+          "min": 504640,
+          "median": 504640.0,
+          "max": 504640
+        }
+      },
+      "tls_total_bytes": {
+        "min": 1088160,
+        "median": 1088169.0,
+        "max": 1088196
+      },
+      "probe_attempts": 175,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 170.129412
+    },
+    {
+      "key_batch": 32,
+      "edges": 12,
+      "layout": "exact",
+      "n": 10,
+      "elapsed_ms": {
+        "min": 1309.496946,
+        "median": 1376.517866,
+        "max": 1417.95116
+      },
+      "phases_ms": {
+        "preview_rbac": {
+          "min": 518.882174,
+          "median": 548.15113,
+          "max": 573.358332
+        },
+        "policy_and_layout": {
+          "min": 2.622085,
+          "median": 2.715502,
+          "max": 2.928849
+        },
+        "old_witness_sign": {
+          "min": 7.844053,
+          "median": 8.775504999999999,
+          "max": 10.524582
+        },
+        "prepare": {
+          "min": 20.891299,
+          "median": 22.54416,
+          "max": 26.063057
+        },
+        "redistribute": {
+          "min": 62.146772,
+          "median": 64.985902,
+          "max": 69.920635
+        },
+        "verify_staged": {
+          "min": 143.427866,
+          "median": 151.21860600000002,
+          "max": 166.484495
+        },
+        "drain_and_erase": {
+          "min": 23.909143,
+          "median": 25.834432999999997,
+          "max": 31.052378
+        },
+        "live_rbac": {
+          "min": 525.024229,
+          "median": 550.6423325000001,
+          "max": 559.933738
+        }
+      },
+      "storage": 112,
+      "staging_storage": 204,
+      "staging_peak": 6,
+      "counts": {
+        "links": {
+          "min": 188,
+          "median": 188.0,
+          "max": 188
+        },
+        "local_share_bytes": {
+          "min": 12288,
+          "median": 12288.0,
+          "max": 12288
+        },
+        "share_payload_bytes": {
+          "min": 446464,
+          "median": 446464.0,
+          "max": 446464
+        },
+        "tls_handshake_bytes": {
+          "min": 575239,
+          "median": 575265.5,
+          "max": 575294
+        },
+        "tls_data_bytes": {
+          "min": 463760,
+          "median": 463760.0,
+          "max": 463760
+        },
+        "framed_plaintext_bytes": {
+          "min": 455488,
+          "median": 455488.0,
+          "max": 455488
+        }
+      },
+      "tls_total_bytes": {
+        "min": 1038999,
+        "median": 1039025.5,
+        "max": 1039054
+      },
+      "probe_attempts": 174,
+      "probe_failures": 0,
+      "max_probe_failure_window_ms": 0.0,
+      "worst_probe_success_gap_ms": 176.885671
+    }
+  ],
+  "affine_minus_exact_paired": [
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "n": 10,
+      "elapsed_ms": {
+        "min": -72.333167,
+        "median": -5.551489999999944,
+        "max": 61.77215699999988
+      },
+      "redistribute_ms": {
+        "min": -2.5998639999999966,
+        "median": 0.2815544999999986,
+        "max": 5.0533339999999995
+      },
+      "tls_total_bytes": {
+        "min": 466,
+        "median": 507.0,
+        "max": 525
+      }
+    },
+    {
+      "key_batch": 1,
+      "edges": 8,
+      "n": 10,
+      "elapsed_ms": {
+        "min": -20.72569899999985,
+        "median": -1.4454015000000027,
+        "max": 22.37027400000011
+      },
+      "redistribute_ms": {
+        "min": -2.994439,
+        "median": 0.7530080000000012,
+        "max": 6.797919
+      },
+      "tls_total_bytes": {
+        "min": 985,
+        "median": 1011.0,
+        "max": 1047
+      }
+    },
+    {
+      "key_batch": 1,
+      "edges": 12,
+      "n": 10,
+      "elapsed_ms": {
+        "min": -96.2105039999999,
+        "median": -5.199655999999891,
+        "max": 46.00893599999995
+      },
+      "redistribute_ms": {
+        "min": -5.625527000000005,
+        "median": 3.7461160000000007,
+        "max": 16.162424
+      },
+      "tls_total_bytes": {
+        "min": 1508,
+        "median": 1530.0,
+        "max": 1561
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 4,
+      "n": 10,
+      "elapsed_ms": {
+        "min": -8.665862999999945,
+        "median": 4.437278500000048,
+        "max": 63.852667999999994
+      },
+      "redistribute_ms": {
+        "min": -6.732336999999994,
+        "median": 2.254984999999998,
+        "max": 21.855194999999995
+      },
+      "tls_total_bytes": {
+        "min": 16365,
+        "median": 16393.0,
+        "max": 16413
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 8,
+      "n": 10,
+      "elapsed_ms": {
+        "min": -40.66700700000001,
+        "median": 10.074522499999944,
+        "max": 31.323057999999946
+      },
+      "redistribute_ms": {
+        "min": -3.8307769999999977,
+        "median": 5.878422999999994,
+        "max": 17.021700999999993
+      },
+      "tls_total_bytes": {
+        "min": 32737,
+        "median": 32766.5,
+        "max": 32797
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 12,
+      "n": 10,
+      "elapsed_ms": {
+        "min": 5.281473000000005,
+        "median": 17.02643000000012,
+        "max": 53.136392000000114
+      },
+      "redistribute_ms": {
+        "min": 2.4752050000000025,
+        "median": 5.982247000000008,
+        "max": 13.481551000000003
+      },
+      "tls_total_bytes": {
+        "min": 49106,
+        "median": 49154.0,
+        "max": 49165
+      }
+    }
+  ],
+  "shamir_policy_controls": [
+    {
+      "edges": 0,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 720,
+      "shamir_5_false_rejects": 193860
+    },
+    {
+      "edges": 4,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 896,
+      "shamir_5_false_rejects": 193684
+    },
+    {
+      "edges": 8,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 1072,
+      "shamir_5_false_rejects": 193508
+    },
+    {
+      "edges": 12,
+      "example_forbidden_four": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "shamir_4_reconstructed_test_key": true,
+      "example_authorized_four": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "shamir_5_reconstructed_from_four": false,
+      "shamir_5_reconstructed_from_five": true,
+      "shamir_4_false_accepts": 1248,
+      "shamir_5_false_rejects": 193332
+    }
+  ],
+  "longitudinal_order_controls": [
+    {
+      "layout": "affine",
+      "first_granted_before_edges": 4,
+      "safe": {
+        "visible_rank": 76,
+        "rank_with_target": 77,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 100,
+        "rank_with_target": 100,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "affine",
+      "first_granted_before_edges": 8,
+      "safe": {
+        "visible_rank": 48,
+        "rank_with_target": 49,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 72,
+        "rank_with_target": 72,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "affine",
+      "first_granted_before_edges": 12,
+      "safe": {
+        "visible_rank": 20,
+        "rank_with_target": 21,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 44,
+        "rank_with_target": 44,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "exact",
+      "first_granted_before_edges": 4,
+      "safe": {
+        "visible_rank": 67,
+        "rank_with_target": 68,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 88,
+        "rank_with_target": 88,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "exact",
+      "first_granted_before_edges": 8,
+      "safe": {
+        "visible_rank": 48,
+        "rank_with_target": 49,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 72,
+        "rank_with_target": 72,
+        "recovers_key": true
+      }
+    },
+    {
+      "layout": "exact",
+      "first_granted_before_edges": 12,
+      "safe": {
+        "visible_rank": 20,
+        "rank_with_target": 21,
+        "recovers_key": false
+      },
+      "early": {
+        "visible_rank": 44,
+        "rank_with_target": 44,
+        "recovers_key": true
+      }
+    }
+  ]
+}

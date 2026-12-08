@@ -1,0 +1,363 @@
+{
+  "mask_patterns": {
+    "audit_prime": 65537,
+    "representatives": [
+      {
+        "span": 0,
+        "checked": 7,
+        "one_dimension": 0
+      },
+      {
+        "span": 1,
+        "checked": 35,
+        "one_dimension": 3
+      },
+      {
+        "span": 2,
+        "checked": 66,
+        "one_dimension": 0
+      },
+      {
+        "span": 3,
+        "checked": 93,
+        "one_dimension": 0
+      },
+      {
+        "span": 4,
+        "checked": 120,
+        "one_dimension": 0
+      },
+      {
+        "span": 5,
+        "checked": 114,
+        "one_dimension": 0
+      },
+      {
+        "span": 6,
+        "checked": 81,
+        "one_dimension": 0
+      },
+      {
+        "span": 7,
+        "checked": 54,
+        "one_dimension": 0
+      },
+      {
+        "span": 8,
+        "checked": 27,
+        "one_dimension": 0
+      }
+    ]
+  },
+  "two_edge_path": {
+    "core_widths": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      3
+    ],
+    "subsets_by_size": [
+      1,
+      9,
+      36,
+      84,
+      126
+    ],
+    "prime_field_bound": 8589934592,
+    "lower_certificate_rows": 24
+  },
+  "three_edge_path": {
+    "core_widths": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      3
+    ],
+    "subsets_by_size": [
+      1,
+      12,
+      66,
+      220,
+      495
+    ],
+    "prime_field_bound": 793714773254144
+  },
+  "three_edge_path_geometry": {
+    "excluded_allocations": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "terminal_plane_cases": 15,
+    "remaining_eight_extra_allocations": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "matched_instances": [
+    {
+      "participants": 12,
+      "added_domains": 1,
+      "exterior": 6,
+      "field": "65537",
+      "seed": 71,
+      "sample_per_size": null,
+      "forbidden_quartets": 44,
+      "authorized_quartets": 451,
+      "layouts": {
+        "path": {
+          "symbols": 22,
+          "max": 3,
+          "forbidden_checked": 343,
+          "authorized_checked": 451,
+          "five_sets_checked": 792
+        },
+        "converging_star": {
+          "symbols": 20,
+          "max": 3,
+          "forbidden_checked": 343,
+          "authorized_checked": 451,
+          "five_sets_checked": 792
+        }
+      }
+    },
+    {
+      "participants": 15,
+      "added_domains": 2,
+      "exterior": 6,
+      "field": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+      "seed": 73,
+      "sample_per_size": null,
+      "forbidden_quartets": 82,
+      "authorized_quartets": 1283,
+      "layouts": {
+        "path": {
+          "symbols": 29,
+          "max": 3,
+          "forbidden_checked": 658,
+          "authorized_checked": 1283,
+          "five_sets_checked": 3003
+        },
+        "converging_star": {
+          "symbols": 29,
+          "max": 3,
+          "forbidden_checked": 658,
+          "authorized_checked": 1283,
+          "five_sets_checked": 3003
+        }
+      }
+    },
+    {
+      "participants": 18,
+      "added_domains": 3,
+      "exterior": 6,
+      "field": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+      "seed": 117,
+      "sample_per_size": null,
+      "forbidden_quartets": 132,
+      "authorized_quartets": 2928,
+      "layouts": {
+        "path": {
+          "symbols": 38,
+          "max": 3,
+          "forbidden_checked": 1120,
+          "authorized_checked": 2928,
+          "five_sets_checked": 8568
+        },
+        "converging_star": {
+          "symbols": 38,
+          "max": 3,
+          "forbidden_checked": 1120,
+          "authorized_checked": 2928,
+          "five_sets_checked": 8568
+        }
+      }
+    },
+    {
+      "participants": 48,
+      "added_domains": 3,
+      "exterior": 36,
+      "field": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+      "seed": 301,
+      "sample_per_size": null,
+      "forbidden_quartets": 852,
+      "authorized_quartets": 193728,
+      "layouts": {
+        "path": {
+          "symbols": 68,
+          "max": 3,
+          "forbidden_checked": 19325,
+          "authorized_checked": 193728,
+          "five_sets_checked": 0
+        },
+        "converging_star": {
+          "symbols": 68,
+          "max": 3,
+          "forbidden_checked": 19325,
+          "authorized_checked": 193728,
+          "five_sets_checked": 0
+        }
+      }
+    },
+    {
+      "participants": 72,
+      "added_domains": 15,
+      "exterior": 24,
+      "field": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+      "seed": 831,
+      "sample_per_size": 1300,
+      "forbidden_quartets": 2676,
+      "authorized_quartets": 1026114,
+      "layouts": {
+        "path": {
+          "symbols": 166,
+          "max": 3,
+          "forbidden_checked": 5349,
+          "authorized_checked": 1300,
+          "five_sets_checked": 0
+        },
+        "converging_star": {
+          "symbols": 164,
+          "max": 3,
+          "forbidden_checked": 5349,
+          "authorized_checked": 1300,
+          "five_sets_checked": 0
+        }
+      }
+    }
+  ]
+}

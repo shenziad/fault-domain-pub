@@ -1,0 +1,101 @@
+{
+  "actual_four_edge_interface": {
+    "left_ambient_rank": 11,
+    "right_ambient_rank": 11,
+    "joined_ambient_rank": 13,
+    "intersection_rank": 9,
+    "shared_site_with_primary_rank": 8,
+    "extra_shared_mask_dimensions": 1,
+    "left_stored": 23,
+    "right_stored": 23,
+    "shared_site_stored": 7,
+    "views_checked": 1941,
+    "crossing_views_checked": 1437
+  },
+  "minimal_interface_at_the_end_of_four_edges": {
+    "left_pair_views": [
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        11
+      ]
+    ],
+    "left_required_mask_lines": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          6,
+          12,
+          6,
+          -6,
+          8,
+          3,
+          5,
+          3,
+          0
+        ]
+      ]
+    ],
+    "right_anchor_mask_rank": 2,
+    "right_anchor_mask_rank_inside_shared_site": 1
+  },
+  "equal_anchor_extension_constraints": {
+    "forcing_left_views": 173,
+    "plucker_coordinates": 36,
+    "linear_constraint_rank": 31,
+    "linear_solution_space_dimension": 5,
+    "generating_left_views": [
+      {
+        "members": [
+          14
+        ],
+        "rank_after": 21
+      },
+      {
+        "members": [
+          8,
+          9
+        ],
+        "rank_after": 25
+      },
+      {
+        "members": [
+          9,
+          11
+        ],
+        "rank_after": 29
+      },
+      {
+        "members": [
+          6,
+          7,
+          9
+        ],
+        "rank_after": 30
+      },
+      {
+        "members": [
+          6,
+          7,
+          10
+        ],
+        "rank_after": 31
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "formal_layouts": {
+    "root_with_ordinary_siblings": {
+      "arcs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "selected_leaves": [
+        1
+      ],
+      "exterior_sites": 2,
+      "stored": 47,
+      "forbidden_views": 1755,
+      "authorized_quartets": 5791
+    },
+    "selected_leaves_at_both_ends_of_an_edge": {
+      "arcs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "selected_leaves": [
+        2,
+        3,
+        5
+      ],
+      "exterior_sites": 0,
+      "stored": 55,
+      "forbidden_views": 1789,
+      "authorized_quartets": 5757
+    },
+    "all_leaves_selected_on_a_hub_chain": {
+      "arcs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "selected_leaves": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "exterior_sites": 0,
+      "stored": 62,
+      "forbidden_views": 2632,
+      "authorized_quartets": 10318
+    }
+  },
+  "matched_families": [
+    {
+      "copies": 1,
+      "sites": 56,
+      "participants": 174,
+      "added_domains": 55,
+      "degree_pair_counts": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          28
+        ],
+        [
+          1,
+          1,
+          19
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          8
+        ]
+      ],
+      "forbidden_quartets_by_site_span": {
+        "2": 10028,
+        "3": 9240
+      },
+      "per_signer_and_site_removal_distributions_agree": true,
+      "lower_by_disjoint_blocks": 91,
+      "lower_on_added_path": 21,
+      "discounted_leaves": 28,
+      "cost_lower": 454,
+      "cost_upper": 452,
+      "gap_lower": 2
+    },
+    {
+      "copies": 2,
+      "sites": 112,
+      "participants": 342,
+      "added_domains": 111,
+      "degree_pair_counts": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          56
+        ],
+        [
+          1,
+          1,
+          38
+        ],
+        [
+          4,
+          1,
+          17
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "forbidden_quartets_by_site_span": {
+        "2": 38868,
+        "3": 37296
+      },
+      "per_signer_and_site_removal_distributions_agree": true,
+      "lower_by_disjoint_blocks": 182,
+      "lower_on_added_path": 44,
+      "discounted_leaves": 56,
+      "cost_lower": 904,
+      "cost_upper": 900,
+      "gap_lower": 4
+    },
+    {
+      "copies": 3,
+      "sites": 168,
+      "participants": 510,
+      "added_domains": 167,
+      "degree_pair_counts": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          84
+        ],
+        [
+          1,
+          1,
+          57
+        ],
+        [
+          4,
+          1,
+          25
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "forbidden_quartets_by_site_span": {
+        "2": 86524,
+        "3": 84168
+      },
+      "per_signer_and_site_removal_distributions_agree": true,
+      "lower_by_disjoint_blocks": 273,
+      "lower_on_added_path": 65,
+      "discounted_leaves": 84,
+      "cost_lower": 1352,
+      "cost_upper": 1348,
+      "gap_lower": 4
+    }
+  ],
+  "four_dimensional_comparator": {
+    "participants": 174,
+    "prime": "2305843009213693951",
+    "seed": 23543,
+    "random_groups_per_large_size": 512,
+    "all_forbidden_quartets": 19268,
+    "symbols": 452,
+    "max": 3,
+    "forbidden_checked": 20467,
+    "authorized_checked": 512,
+    "five_sets_checked": 0
+  }
+}

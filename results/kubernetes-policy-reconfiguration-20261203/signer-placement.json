@@ -1,0 +1,338 @@
+[
+  {
+    "namespace": "odss-site-0",
+    "pod": "signer-0-84b64d88d9-s9ks7",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-0",
+    "pod": "signer-1-7cd9489894-tnl27",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-0",
+    "pod": "signer-2-f6c89b98c-jnpsg",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-1",
+    "pod": "signer-0-755f88676f-wk99r",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-1",
+    "pod": "signer-1-c55c885db-x2sj8",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-1",
+    "pod": "signer-2-5b67b4f48c-kwrzj",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-10",
+    "pod": "signer-0-9ccbd94cc-5p75v",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-10",
+    "pod": "signer-1-8494cbb454-qfdhm",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-10",
+    "pod": "signer-2-795c7859f9-sj5l5",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-11",
+    "pod": "signer-0-6f5f6c7df9-5pwwv",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-11",
+    "pod": "signer-1-56f6b864-45mkl",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-11",
+    "pod": "signer-2-5b58b84965-tfbgj",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-12",
+    "pod": "signer-0-bf9bcf749-q25tf",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-12",
+    "pod": "signer-1-6547697cf4-njxw6",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-12",
+    "pod": "signer-2-78bd8c7579-kvzk8",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-13",
+    "pod": "signer-0-5c68f8887f-94pms",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-13",
+    "pod": "signer-1-59cd6459fd-k2zxk",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-13",
+    "pod": "signer-2-786c9fdf87-595v9",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-14",
+    "pod": "signer-0-8464949687-lhpcv",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-14",
+    "pod": "signer-1-5bdc4b96dd-8cnhs",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-14",
+    "pod": "signer-2-578d684745-f4h2f",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-15",
+    "pod": "signer-0-78db8779d9-xhf6v",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-15",
+    "pod": "signer-1-6f58f7d5d6-n46c8",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-15",
+    "pod": "signer-2-6ffb656547-58vcd",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-2",
+    "pod": "signer-0-646b7d85-9mx9g",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-2",
+    "pod": "signer-1-8496b67bc4-dqhqq",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-2",
+    "pod": "signer-2-9df668fbc-zcm8c",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-3",
+    "pod": "signer-0-55c5646c5c-hjg8d",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-3",
+    "pod": "signer-1-7bc5dc4668-4bzfk",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-3",
+    "pod": "signer-2-69ff586777-8thp9",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-4",
+    "pod": "signer-0-69d8565569-84df8",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-4",
+    "pod": "signer-1-57cb844b94-hbb2l",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-4",
+    "pod": "signer-2-556688c65f-66j6c",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-5",
+    "pod": "signer-0-597555cd95-lbscd",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-5",
+    "pod": "signer-1-fc85b7f7b-6wv4k",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-5",
+    "pod": "signer-2-758c74f58f-z9sxw",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-6",
+    "pod": "signer-0-6b8c97bfb5-rtqdr",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-6",
+    "pod": "signer-1-74b76c69fd-fb4zt",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-6",
+    "pod": "signer-2-8fd959465-cj2bn",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-7",
+    "pod": "signer-0-8544d59877-25rkp",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-7",
+    "pod": "signer-1-6bc8689786-km9j7",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-7",
+    "pod": "signer-2-8466669df9-74n9q",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-8",
+    "pod": "signer-0-986469c9-nk2mg",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-8",
+    "pod": "signer-1-54bbc7576-2l28s",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-8",
+    "pod": "signer-2-5646cd44b9-75ttn",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-9",
+    "pod": "signer-0-77f79b665c-bdkk9",
+    "node": "policy-reconfig-20261203-worker",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-9",
+    "pod": "signer-1-695c5d65c8-w9fmr",
+    "node": "policy-reconfig-20261203-worker2",
+    "image": "odss-policy:20261203",
+    "ready": true
+  },
+  {
+    "namespace": "odss-site-9",
+    "pod": "signer-2-758896f9d7-cb9st",
+    "node": "policy-reconfig-20261203-worker3",
+    "image": "odss-policy:20261203",
+    "ready": true
+  }
+]
