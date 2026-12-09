@@ -1,0 +1,50 @@
+{
+  "edges": 12,
+  "signers": 45,
+  "exterior_sites": 2,
+  "symbols": 109,
+  "max_symbols_per_signer": 3,
+  "quartets": 148995,
+  "field_prime": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+  "seed": 71,
+  "sample_per_stratum": 512,
+  "layout_sha256": "0a9837fc17a128252bee5b9611ec1d7bdaf926000da1a94cb7301956b949dcbe",
+  "generation_ms": {
+    "samples": [
+      3.3974209982261527,
+      3.1804399986867793,
+      3.1862910000199918,
+      3.178696999384556,
+      3.231155998946633,
+      3.2227599986072164,
+      3.1313660001615062
+    ],
+    "median": 3.1862910000199918,
+    "min": 3.1313660001615062,
+    "max": 3.3974209982261527
+  },
+  "rss_through_generation_kib": 25560,
+  "rss_through_verification_kib": 26840,
+  "verification": {
+    "mode": "exhaustive_up_to_four",
+    "seconds": 73.566752024999,
+    "cohorts_before_deduplication": {
+      "size_0": 1,
+      "size_1": 45,
+      "size_2": 990,
+      "size_3": 14190,
+      "size_4": 148995
+    },
+    "authorized_by_size": {
+      "4": 147873
+    },
+    "forbidden_by_size": {
+      "0": 1,
+      "1": 45,
+      "2": 990,
+      "3": 14190,
+      "4": 1122
+    },
+    "total_unique_checked": 164221
+  }
+}

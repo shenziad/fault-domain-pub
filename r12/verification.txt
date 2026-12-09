@@ -1,0 +1,11 @@
+R12 release checks, December 9, 2026
+
+PASS: bash verify.sh proof
+PASS: bash verify.sh deployment
+PASS: python3 r12/replay.py --full-construction
+
+The supplemental replay matches the geometric case map, six archived
+Ristretto255 matrix fingerprints and dimensions, the fresh construction
+and rank audit for each matched-tree instance, and the archived path
+and branching-tree trace summaries. Timing values remain measurements
+from the respective runs and are excluded from exact replay comparisons.

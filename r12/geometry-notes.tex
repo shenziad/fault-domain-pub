@@ -1,0 +1,33 @@
+% Archived local geometry reductions, R9 proof text.
+\paragraph{Excluding $n+19$ symbols on a three-edge path.}\label{app:path-geometry}
+Number the 14 profiles of Section~\ref{sec:matched-capacity} in lexicographic order from zero. The sums in \certkey{path_seven_extra_bounds.json} use indices $3$--$6$ and $9$--$13$ on sites 0--2 and index $1$ on sites 1--3. They adjoin the middle anchor line of the window. Lemma~\ref{lem:light-primary} forces an increment of one at each two-symbol pair member. A two-symbol middle anchor also forces increment one at both outer anchors, by the eight-term exclusion above.
+
+The remaining sums are in \certkey{path_geometry_bounds.json}. With three-symbol anchors and a two-symbol member in each adjacent pair, the argument for two distinct outer lines above and the mixed case \certkey{local/two_light_pairs-01} force both outer lines to equal the hub line. Applying this at $c_1,c_2$ for profile 7 and at $c_1$ for profile 8 gives the common lines in Table~\ref{tab:seven-extras}. The sums \certkey{common/7} and \certkey{common/8} exclude those profiles.
+
+For profiles 0 and 2 the two sums under \certkey{local/one_all_light_pair} with suffixes 00 and 10 force $D_1\ne D_2$. Hence $P_1=D_1+D_2$ and the equal-plane argument gives $P_0\ne P_1$. In particular $P_0=P_2$ is impossible, since that plane would contain both $D_1,D_2$. The three keys beginning with \certkey{middle/2-} cover the cases for profile 2 in Table~\ref{tab:seven-extras}.
+
+For profile 0, $P_1$ and $P_2$ share $D_2$. In particular $P_2=P_1$ would make $P_0+P_2$ three-dimensional. The sum \certkey{middle/0-three} excludes that dimension, so $V=P_0\oplus P_2$. The triples $a_0b_0c_2$ and $a_2b_2c_1$ are forbidden and contain $P_0+P_1$ and $P_1+P_2$ in their respective spans. Thus the projections $g_0,g_2$ of $e$ are independent of the respective anchor lines $D_1,D_2$. Moreover $D_0=\langle g_0\rangle$ or $D_3=\langle g_2\rangle$ would allow an outer anchor and the opposite pair to span $e$. We may normalize the noncoincident outer lines to $\langle d_1+g_0\rangle$ and $\langle d_2+g_2\rangle$. The sums \certkey{outer/01} and \certkey{outer/11} exclude both cases with $D_3\ne D_2$.
+
+The equal-plane argument at $c_3$ gives $P_3\ne P_2$. The primary line of the two-symbol $a_2$ differs from $D_2$ by Lemma~\ref{lem:light-primary}, so the view of $a_3b_3a_2$ spans $P_2+P_3$. This forbidden triple excludes $e$. Hence the line $P_3/D_2$ cannot lie in the span of $g_0,g_2$ in the quotient, which gives the stated representative with coefficient one on $d_1$. Membership in the planes spanned by pairs of fixed lines gives the three equations through $(0,0)$ and, for $D_0\ne D_1$, the two further equations. These arrangements have one or four intersection points, three or five single-line types and one type on no line. The keys in \certkey{terminal} start with 0 for $D_0=D_1$ and 1 for $D_0=\langle d_1+g_0\rangle$, followed by the coordinates of the representative in \certkey{TERMINAL_CASES}.
+
+To check a sum, write the rank of $W_S+X$ as $q(S)+\dim((W_S\cap V)+X)$ for $X\subseteq V$. If $H\subseteq W_S\cap V$ is known, the primary dimension is at least $\max\{f(S),\dim(H+X)\}$ and at most $\min\{4,f(S)+\dim X-\dim(H\cap X)\}$. The anchor lines and the planes contained in domain pairs supply $H$. The verifier substitutes these bounds and combines the listed rank inequalities with positive rational weights to give $0\ge1$ in each excluded case.
+
+\paragraph{Two extras at every site.}\label{app:two-extras-each}
+Use sites 0--2 and $L=D_1$ in \certkey{path_seven_extra_bounds.json}.
+Key 11 uses $t(c_0)=t(c_2)=1$ for a two-symbol hub. Key 9 uses
+$t(b_1)=1$ for a two-symbol pair member. Before the share caps are
+substituted, the weighted rank gaps reduce to $q(c_0)+2q(c_1)-4$ and
+$q(b_0)+4q(c_0)+2q(b_1)-9$, respectively.
+For the common-line case use \certkey{eight_extra/9} in
+\certkey{path_geometry_bounds.json}, with core bits in site order and
+$L,V,e$ in the next three bits. Twice the weighted sum of its rank gaps,
+before its projected-rank cap is added, is
+\[
+\begin{aligned}
+  &4q(b_1a_2b_2)+2q(b_1)+4q(c_1)-4q(a_2)\\
+  &\quad{}+3q(b_2)+q(c_2)+q(b_3)+3q(c_3)-32.
+\end{aligned}
+\]
+Here $q(b_i)=1$ and $q(a_i)=q(c_i)=2$. The sum is
+$4q(b_1a_2b_2)-18$ and $q(b_1a_2b_2)\le4$.
+

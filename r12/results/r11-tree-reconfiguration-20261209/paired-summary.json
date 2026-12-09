@@ -1,0 +1,672 @@
+{
+  "safe_transitions": 48,
+  "run_wall_seconds": 104.0241060256958,
+  "api_transport_retries": 0,
+  "verified_signatures": 792,
+  "service_probe_attempts": 776,
+  "service_probe_failures": 0,
+  "worst_probe_success_gap_ms": 175.927617,
+  "rbac_fraction_median": 0.8635868000995648,
+  "comparisons": [
+    {
+      "key_batch": 1,
+      "from_edges": 0,
+      "edges": 4,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 76,
+          "staged_symbols_per_key": 124,
+          "staged_signer_peak_per_key": 4,
+          "remote_payload_bytes": {
+            "min": 9344,
+            "median": 9344.0,
+            "max": 9344
+          },
+          "remote_tls_bytes": {
+            "min": 613148,
+            "median": 613150.0,
+            "max": 613171
+          },
+          "redistribution_ms": {
+            "min": 40.54436,
+            "median": 41.948510999999996,
+            "max": 44.936673
+          },
+          "end_to_end_ms": {
+            "min": 1174.683723,
+            "median": 1222.9139995,
+            "max": 1252.632169
+          },
+          "rbac_ms": {
+            "min": 1063.735949,
+            "median": 1105.7734825,
+            "max": 1131.284403
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 72,
+          "staged_symbols_per_key": 120,
+          "staged_signer_peak_per_key": 4,
+          "remote_payload_bytes": {
+            "min": 8896,
+            "median": 8896.0,
+            "max": 8896
+          },
+          "remote_tls_bytes": {
+            "min": 612675,
+            "median": 612683.5,
+            "max": 612712
+          },
+          "redistribution_ms": {
+            "min": 39.849622,
+            "median": 41.750581,
+            "max": 43.825294
+          },
+          "end_to_end_ms": {
+            "min": 1226.872407,
+            "median": 1251.1229250000001,
+            "max": 1262.244999
+          },
+          "rbac_ms": {
+            "min": 1104.335141,
+            "median": 1129.3428294999999,
+            "max": 1149.281733
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 448,
+          "median": 448.0,
+          "max": 448,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 456,
+          "median": 467.0,
+          "max": 475,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -3.280934000000002,
+          "median": 0.1979299999999995,
+          "max": 5.087051000000002,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -52.18868399999997,
+          "median": -29.927548000000115,
+          "max": -6.1755849999999555,
+          "positive": 0,
+          "negative": 4,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -40.59919200000013,
+          "median": -30.652468,
+          "max": -3.831087999999909,
+          "positive": 0,
+          "negative": 4,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 1,
+      "from_edges": 4,
+      "edges": 8,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 100,
+          "staged_symbols_per_key": 176,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 12416,
+            "median": 12416.0,
+            "max": 12416
+          },
+          "remote_tls_bytes": {
+            "min": 616219,
+            "median": 616223.5,
+            "max": 616232
+          },
+          "redistribution_ms": {
+            "min": 41.548559,
+            "median": 44.058567,
+            "max": 45.095603
+          },
+          "end_to_end_ms": {
+            "min": 1164.051592,
+            "median": 1220.594849,
+            "max": 1253.670965
+          },
+          "rbac_ms": {
+            "min": 1045.964519,
+            "median": 1102.848856,
+            "max": 1136.376663
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 92,
+          "staged_symbols_per_key": 164,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 11392,
+            "median": 11392.0,
+            "max": 11392
+          },
+          "remote_tls_bytes": {
+            "min": 615183,
+            "median": 615209.5,
+            "max": 615221
+          },
+          "redistribution_ms": {
+            "min": 42.245718,
+            "median": 44.140547999999995,
+            "max": 54.034949
+          },
+          "end_to_end_ms": {
+            "min": 1205.187744,
+            "median": 1215.832234,
+            "max": 1263.302705
+          },
+          "rbac_ms": {
+            "min": 1083.193636,
+            "median": 1093.364794,
+            "max": 1147.443538
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 1024,
+          "median": 1024.0,
+          "max": 1024,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 1002,
+          "median": 1018.5,
+          "max": 1036,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -9.156166999999996,
+          "median": -1.7470925000000008,
+          "max": 2.8498850000000004,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -52.13915599999996,
+          "median": -13.65037550000011,
+          "max": 38.197245000000066,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -51.70644799999991,
+          "median": -15.402223499999991,
+          "max": 53.18302700000004,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 1,
+      "from_edges": 8,
+      "edges": 12,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 124,
+          "staged_symbols_per_key": 224,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 15488,
+            "median": 15488.0,
+            "max": 15488
+          },
+          "remote_tls_bytes": {
+            "min": 619274,
+            "median": 619281.0,
+            "max": 619286
+          },
+          "redistribution_ms": {
+            "min": 43.247597,
+            "median": 44.101858,
+            "max": 47.104422
+          },
+          "end_to_end_ms": {
+            "min": 1219.027378,
+            "median": 1225.443268,
+            "max": 1228.734749
+          },
+          "rbac_ms": {
+            "min": 1102.7799949999999,
+            "median": 1106.3736645,
+            "max": 1114.493469
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 116,
+          "staged_symbols_per_key": 208,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 14464,
+            "median": 14464.0,
+            "max": 14464
+          },
+          "remote_tls_bytes": {
+            "min": 618253,
+            "median": 618276.0,
+            "max": 618282
+          },
+          "redistribution_ms": {
+            "min": 40.069611,
+            "median": 45.737656,
+            "max": 47.070402
+          },
+          "end_to_end_ms": {
+            "min": 1176.883693,
+            "median": 1219.7206820000001,
+            "max": 1232.229377
+          },
+          "rbac_ms": {
+            "min": 1062.198374,
+            "median": 1100.99002,
+            "max": 1116.517409
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 1024,
+          "median": 1024.0,
+          "max": 1024,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 992,
+          "median": 1010.0,
+          "max": 1023,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -2.405433000000002,
+          "median": -0.6334565000000012,
+          "max": 3.6127559999999974,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -6.752649000000019,
+          "median": 7.351596500000028,
+          "max": 42.143685000000005,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -13.737414000000172,
+          "median": 10.712181500000042,
+          "max": 41.63802099999975,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "from_edges": 0,
+      "edges": 4,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 76,
+          "staged_symbols_per_key": 124,
+          "staged_signer_peak_per_key": 4,
+          "remote_payload_bytes": {
+            "min": 299008,
+            "median": 299008.0,
+            "max": 299008
+          },
+          "remote_tls_bytes": {
+            "min": 902796,
+            "median": 902804.0,
+            "max": 902811
+          },
+          "redistribution_ms": {
+            "min": 49.97578,
+            "median": 50.63229,
+            "max": 52.394726
+          },
+          "end_to_end_ms": {
+            "min": 1281.274238,
+            "median": 1324.4263605,
+            "max": 1338.515177
+          },
+          "rbac_ms": {
+            "min": 1068.1013910000001,
+            "median": 1102.4034864999999,
+            "max": 1108.369426
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 72,
+          "staged_symbols_per_key": 120,
+          "staged_signer_peak_per_key": 4,
+          "remote_payload_bytes": {
+            "min": 284672,
+            "median": 284672.0,
+            "max": 284672
+          },
+          "remote_tls_bytes": {
+            "min": 888443,
+            "median": 888470.5,
+            "max": 888490
+          },
+          "redistribution_ms": {
+            "min": 48.168946,
+            "median": 48.8493085,
+            "max": 51.401527
+          },
+          "end_to_end_ms": {
+            "min": 1326.128534,
+            "median": 1334.85212,
+            "max": 1344.869453
+          },
+          "rbac_ms": {
+            "min": 1102.532475,
+            "median": 1107.255157,
+            "max": 1118.582965
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 14336,
+          "median": 14336.0,
+          "max": 14336,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 14321,
+          "median": 14331.5,
+          "max": 14357,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -0.7829990000000038,
+          "median": 1.6767770000000013,
+          "max": 3.7954409999999967,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -52.688061999999945,
+          "median": -11.072632999999882,
+          "max": 2.773236999999881,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -34.43108399999983,
+          "median": -10.150048500000025,
+          "max": 0.383216999999604,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "from_edges": 4,
+      "edges": 8,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 100,
+          "staged_symbols_per_key": 176,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 397312,
+            "median": 397312.0,
+            "max": 397312
+          },
+          "remote_tls_bytes": {
+            "min": 1001110,
+            "median": 1001115.0,
+            "max": 1001119
+          },
+          "redistribution_ms": {
+            "min": 53.579351,
+            "median": 56.142527,
+            "max": 59.616093
+          },
+          "end_to_end_ms": {
+            "min": 1248.50273,
+            "median": 1329.906528,
+            "max": 1347.624962
+          },
+          "rbac_ms": {
+            "min": 1033.9124980000001,
+            "median": 1093.878341,
+            "max": 1111.115984
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 92,
+          "staged_symbols_per_key": 164,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 364544,
+            "median": 364544.0,
+            "max": 364544
+          },
+          "remote_tls_bytes": {
+            "min": 968340,
+            "median": 968348.5,
+            "max": 968366
+          },
+          "redistribution_ms": {
+            "min": 52.47099,
+            "median": 52.954218999999995,
+            "max": 60.29554
+          },
+          "end_to_end_ms": {
+            "min": 1318.191846,
+            "median": 1330.666357,
+            "max": 1333.672785
+          },
+          "rbac_ms": {
+            "min": 1089.160492,
+            "median": 1107.469337,
+            "max": 1110.3461029999999
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 32768,
+          "median": 32768.0,
+          "max": 32768,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 32750,
+          "median": 32766.0,
+          "max": 32774,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -6.716189,
+          "median": 3.2799915000000013,
+          "max": 6.961736000000002,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -69.68911600000001,
+          "median": -2.8308490000000575,
+          "max": 18.09421700000007,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -55.247993999999835,
+          "median": -14.389115500000003,
+          "max": 2.3661200000001372,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "from_edges": 8,
+      "edges": 12,
+      "pairs": 4,
+      "layouts": {
+        "ordinary": {
+          "steady_symbols_per_key": 124,
+          "staged_symbols_per_key": 224,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 495616,
+            "median": 495616.0,
+            "max": 495616
+          },
+          "remote_tls_bytes": {
+            "min": 1099408,
+            "median": 1099422.0,
+            "max": 1099443
+          },
+          "redistribution_ms": {
+            "min": 57.818603,
+            "median": 61.2796625,
+            "max": 62.534851
+          },
+          "end_to_end_ms": {
+            "min": 1275.748611,
+            "median": 1336.7068605,
+            "max": 1360.20475
+          },
+          "rbac_ms": {
+            "min": 1055.24825,
+            "median": 1101.0990350000002,
+            "max": 1119.973351
+          }
+        },
+        "discounted": {
+          "steady_symbols_per_key": 116,
+          "staged_symbols_per_key": 208,
+          "staged_signer_peak_per_key": 6,
+          "remote_payload_bytes": {
+            "min": 462848,
+            "median": 462848.0,
+            "max": 462848
+          },
+          "remote_tls_bytes": {
+            "min": 1066646,
+            "median": 1066652.5,
+            "max": 1066662
+          },
+          "redistribution_ms": {
+            "min": 59.017181,
+            "median": 60.6433915,
+            "max": 63.163866
+          },
+          "end_to_end_ms": {
+            "min": 1313.393037,
+            "median": 1333.7667860000001,
+            "max": 1348.605083
+          },
+          "rbac_ms": {
+            "min": 1080.299278,
+            "median": 1101.2938595,
+            "max": 1106.1252869999998
+          }
+        }
+      },
+      "ordinary_minus_discounted": {
+        "remote_payload_bytes": {
+          "min": 32768,
+          "median": 32768.0,
+          "max": 32768,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remote_tls_bytes": {
+          "min": 32762,
+          "median": 32763.0,
+          "max": 32794,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribution_ms": {
+          "min": -1.1985779999999977,
+          "median": -0.5006675000000023,
+          "max": 1.6448620000000034,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        },
+        "end_to_end_ms": {
+          "min": -55.59873300000004,
+          "median": -5.688795000000027,
+          "max": 46.811713000000054,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "rbac_ms": {
+          "min": -50.877036999999746,
+          "median": -0.19482449999986784,
+          "max": 39.674073000000135,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    }
+  ]
+}

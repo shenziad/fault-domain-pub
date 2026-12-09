@@ -1,0 +1,55 @@
+{
+  "edges": 384,
+  "signers": 1161,
+  "exterior_sites": 2,
+  "symbols": 3085,
+  "max_symbols_per_signer": 3,
+  "quartets": 75313176030,
+  "field_prime": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+  "seed": 71,
+  "sample_per_stratum": 512,
+  "layout_sha256": "66edd0e7d85998134f61bdbfa4a3704ddc10d035c013a412f9fc83ee92d14ed3",
+  "generation_ms": {
+    "samples": [
+      1269.3146640012856,
+      1357.9724599985639,
+      1342.8563330016914,
+      1319.1245289999642,
+      1789.6192860025621,
+      1298.6014220005018,
+      1344.7899570019217
+    ],
+    "median": 1342.8563330016914,
+    "min": 1269.3146640012856,
+    "max": 1789.6192860025621
+  },
+  "rss_through_generation_kib": 140800,
+  "rss_through_verification_kib": 140800,
+  "verification": {
+    "mode": "stratified",
+    "seconds": 25.409303735999856,
+    "cohorts_before_deduplication": {
+      "size_0": 1,
+      "size_1": 512,
+      "size_2": 512,
+      "size_3": 512,
+      "domain_with_nearby_signer": 771,
+      "domain_with_exterior_signer": 771,
+      "authorized_across_each_cut": 384,
+      "authorized_nearby": 512,
+      "authorized_anywhere": 512,
+      "authorized_core_and_exterior": 512
+    },
+    "authorized_by_size": {
+      "4": 1912
+    },
+    "forbidden_by_size": {
+      "0": 1,
+      "1": 512,
+      "2": 512,
+      "3": 512,
+      "4": 1541
+    },
+    "total_unique_checked": 4990
+  }
+}

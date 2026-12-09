@@ -1,0 +1,983 @@
+{
+  "projection_seed": 71,
+  "timing_repetitions": 21,
+  "timing_order": "alternating paired order with construction cache cleared",
+  "python": "3.12.3",
+  "platform": "x86_64",
+  "instances": [
+    {
+      "t": 1,
+      "matched_controls": {
+        "participants": 174,
+        "affected_sites": 56,
+        "exterior_sites": 2,
+        "added_fault_domains": 55,
+        "in_out_degree_pairs": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            28
+          ],
+          [
+            1,
+            1,
+            19
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            1,
+            8
+          ]
+        ],
+        "forbidden_quartets_by_site_span": {
+          "2": 10028,
+          "3": 9240
+        },
+        "forbidden_quartets": 19268,
+        "authorized_quartets": 36870733,
+        "forbidden_quartet_count_per_signer_multiset": {
+          "282": 28,
+          "283": 8,
+          "451": 19,
+          "452": 110,
+          "958": 8,
+          "959": 1
+        },
+        "authorized_quartets_after_single_site_removal_multiset": {
+          "34371049": 2,
+          "34371216": 28,
+          "34371383": 19,
+          "34371717": 1,
+          "34371884": 8
+        },
+        "scalar_field_prime": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+        "peak_cap": 3,
+        "exterior_symbols_per_signer": 1
+      },
+      "trees": {
+        "high": {
+          "side": "high",
+          "proven_lower_bound": 454,
+          "lower_bound_basis": "R11 degree-matched separation",
+          "constructive_upper_bound": 492,
+          "instantiated_layout_symbols": 492,
+          "width_histogram": {
+            "1": 6,
+            "2": 18,
+            "3": 150
+          },
+          "peak": 3,
+          "discounted_leaf_count": 8,
+          "discounted_leaf_sites": [
+            12,
+            16,
+            21,
+            26,
+            31,
+            36,
+            41,
+            55
+          ],
+          "matrix_columns": 110,
+          "matrix_sha256": "915920292dabdc06d424395bc2c2773c1eb95a543e8d53b1c632e6809ad0c214",
+          "matrix_file": "t1-high.json.gz",
+          "generation": {
+            "milliseconds": [
+              25.9059,
+              26.190304,
+              25.669498,
+              26.139829,
+              25.57472,
+              26.029392,
+              25.722316,
+              19.224123,
+              18.236461,
+              18.25726,
+              18.503342,
+              19.108847,
+              18.797804,
+              18.540842,
+              18.478585,
+              18.6895,
+              18.482673,
+              18.333423,
+              18.497821,
+              17.694415,
+              17.788011
+            ],
+            "median_ms": 18.6895,
+            "min_ms": 17.694415,
+            "max_ms": 26.190304
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 174
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 15051
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 862924
+              },
+              "4": {
+                "authorized": 8236,
+                "unauthorized": 19268
+              }
+            },
+            "all_forbidden_quartets": 19268,
+            "all_quartets_authorized_only_here": 6929,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": true,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 174,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 19268,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 288,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 3275560,
+            "five_coalitions_covered_by_boundary": 1254260034,
+            "seconds": 76.24452953299988
+          }
+        },
+        "low": {
+          "side": "low",
+          "proven_lower_bound": 370,
+          "lower_bound_basis": "forest vertex cover",
+          "constructive_upper_bound": 452,
+          "instantiated_layout_symbols": 452,
+          "width_histogram": {
+            "1": 6,
+            "2": 58,
+            "3": 110
+          },
+          "peak": 3,
+          "discounted_leaf_count": 28,
+          "discounted_leaf_sites": [
+            9,
+            11,
+            13,
+            14,
+            16,
+            18,
+            19,
+            21,
+            23,
+            24,
+            26,
+            28,
+            29,
+            31,
+            33,
+            34,
+            36,
+            38,
+            39,
+            41,
+            43,
+            44,
+            46,
+            48,
+            49,
+            51,
+            53,
+            55
+          ],
+          "matrix_columns": 90,
+          "matrix_sha256": "516b92a9b6f12b5e20f0afbe334192b5a2fa9fc2e868e930270d6e0ef3308e5d",
+          "matrix_file": "t1-low.json.gz",
+          "generation": {
+            "milliseconds": [
+              20.228106,
+              20.132547,
+              20.042848,
+              20.117007,
+              20.093553,
+              20.272979,
+              20.108551,
+              17.389583,
+              13.551958,
+              13.731835,
+              13.805334,
+              13.788883,
+              14.01161,
+              13.764607,
+              13.788051,
+              13.763094,
+              13.801586,
+              13.730493,
+              14.231302,
+              14.182762,
+              13.202985
+            ],
+            "median_ms": 14.01161,
+            "min_ms": 13.202985,
+            "max_ms": 20.272979
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 174
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 15051
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 862924
+              },
+              "4": {
+                "authorized": 8240,
+                "unauthorized": 19268
+              }
+            },
+            "all_forbidden_quartets": 19268,
+            "all_quartets_authorized_only_here": 6929,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              2,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": true,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 174,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 19268,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 288,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 3275560,
+            "five_coalitions_covered_by_boundary": 1254260034,
+            "seconds": 74.24415038900042
+          }
+        }
+      },
+      "proved_optimum_gap_lower_bound": 2,
+      "instantiated_layout_gap": 40
+    },
+    {
+      "t": 2,
+      "matched_controls": {
+        "participants": 342,
+        "affected_sites": 112,
+        "exterior_sites": 2,
+        "added_fault_domains": 111,
+        "in_out_degree_pairs": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            56
+          ],
+          [
+            1,
+            1,
+            38
+          ],
+          [
+            4,
+            1,
+            17
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        "forbidden_quartets_by_site_span": {
+          "2": 38868,
+          "3": 37296
+        },
+        "forbidden_quartets": 76164,
+        "authorized_quartets": 560000991,
+        "forbidden_quartet_count_per_signer_multiset": {
+          "562": 56,
+          "563": 8,
+          "899": 38,
+          "900": 222,
+          "1910": 17,
+          "2248": 1
+        },
+        "authorized_quartets_after_single_site_removal_multiset": {
+          "540522723": 2,
+          "540523058": 56,
+          "540523393": 38,
+          "540524398": 18
+        },
+        "scalar_field_prime": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+        "peak_cap": 3,
+        "exterior_symbols_per_signer": 1
+      },
+      "trees": {
+        "high": {
+          "side": "high",
+          "proven_lower_bound": 904,
+          "lower_bound_basis": "R11 degree-matched separation",
+          "constructive_upper_bound": 982,
+          "instantiated_layout_symbols": 982,
+          "width_histogram": {
+            "1": 6,
+            "2": 32,
+            "3": 304
+          },
+          "peak": 3,
+          "discounted_leaf_count": 15,
+          "discounted_leaf_sites": [
+            12,
+            16,
+            21,
+            26,
+            31,
+            36,
+            41,
+            56,
+            61,
+            66,
+            71,
+            76,
+            81,
+            86,
+            111
+          ],
+          "matrix_columns": 215,
+          "matrix_sha256": "4b320611deccf3ab0f6543b630652699cee41f287a8f9a3163c333c528709ecf",
+          "matrix_file": "t2-high.json.gz",
+          "generation": {
+            "milliseconds": [
+              70.307291,
+              68.715767,
+              69.984575,
+              72.245127,
+              69.935957,
+              69.678094,
+              71.181021,
+              69.096774,
+              71.075964,
+              69.740541,
+              70.54538,
+              70.382928,
+              72.571872,
+              68.335189,
+              69.540859,
+              84.249177,
+              74.369572,
+              75.186184,
+              77.777763,
+              86.855267,
+              73.030725
+            ],
+            "median_ms": 70.54538,
+            "min_ms": 68.335189,
+            "max_ms": 86.855267
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 342
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "4": {
+                "authorized": 34621,
+                "unauthorized": 76164
+              }
+            },
+            "all_forbidden_quartets": 76164,
+            "all_quartets_authorized_only_here": 33026,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": false,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 342,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 76164,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 576,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 25743432,
+            "five_coalitions_covered_by_boundary": 37861215678,
+            "seconds": 29.072894632998214
+          }
+        },
+        "low": {
+          "side": "low",
+          "proven_lower_bound": 734,
+          "lower_bound_basis": "forest vertex cover",
+          "constructive_upper_bound": 900,
+          "instantiated_layout_symbols": 900,
+          "width_histogram": {
+            "1": 6,
+            "2": 114,
+            "3": 222
+          },
+          "peak": 3,
+          "discounted_leaf_count": 56,
+          "discounted_leaf_sites": [
+            18,
+            20,
+            22,
+            24,
+            25,
+            27,
+            29,
+            30,
+            32,
+            34,
+            35,
+            37,
+            39,
+            40,
+            42,
+            44,
+            45,
+            47,
+            49,
+            50,
+            52,
+            54,
+            55,
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            75,
+            77,
+            79,
+            80,
+            82,
+            84,
+            85,
+            87,
+            89,
+            90,
+            92,
+            94,
+            95,
+            97,
+            99,
+            100,
+            102,
+            104,
+            105,
+            107,
+            109,
+            111
+          ],
+          "matrix_columns": 174,
+          "matrix_sha256": "b16d692e047c7fffdc8a688f0b6d5dfbc7ca875c54a3fffcde1ea7b4fd63263b",
+          "matrix_file": "t2-low.json.gz",
+          "generation": {
+            "milliseconds": [
+              52.101326,
+              52.118899,
+              53.670428,
+              57.221577,
+              54.222645,
+              52.815898,
+              54.209761,
+              52.893453,
+              54.121936,
+              53.066698,
+              52.619219,
+              53.141118,
+              53.033218,
+              51.143454,
+              53.463754,
+              53.636658,
+              59.457523,
+              55.611141,
+              56.092684,
+              54.498357,
+              54.288753
+            ],
+            "median_ms": 53.636658,
+            "min_ms": 51.143454,
+            "max_ms": 59.457523
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 342
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "4": {
+                "authorized": 34619,
+                "unauthorized": 76164
+              }
+            },
+            "all_forbidden_quartets": 76164,
+            "all_quartets_authorized_only_here": 33026,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              2,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": false,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 342,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 76164,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 576,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 25743432,
+            "five_coalitions_covered_by_boundary": 37861215678,
+            "seconds": 28.203208368999185
+          }
+        }
+      },
+      "proved_optimum_gap_lower_bound": 4,
+      "instantiated_layout_gap": 82
+    },
+    {
+      "t": 3,
+      "matched_controls": {
+        "participants": 510,
+        "affected_sites": 168,
+        "exterior_sites": 2,
+        "added_fault_domains": 167,
+        "in_out_degree_pairs": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            84
+          ],
+          [
+            1,
+            1,
+            57
+          ],
+          [
+            4,
+            1,
+            25
+          ],
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            5,
+            1,
+            1
+          ]
+        ],
+        "forbidden_quartets_by_site_span": {
+          "2": 86524,
+          "3": 84168
+        },
+        "forbidden_quartets": 170692,
+        "authorized_quartets": 2785619393,
+        "forbidden_quartet_count_per_signer_multiset": {
+          "842": 84,
+          "843": 8,
+          "1347": 57,
+          "1348": 334,
+          "2862": 25,
+          "3367": 1,
+          "3368": 1
+        },
+        "authorized_quartets_after_single_site_removal_multiset": {
+          "2720458733": 2,
+          "2720459236": 84,
+          "2720459739": 57,
+          "2720461248": 26,
+          "2720461751": 1
+        },
+        "scalar_field_prime": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+        "peak_cap": 3,
+        "exterior_symbols_per_signer": 1
+      },
+      "trees": {
+        "high": {
+          "side": "high",
+          "proven_lower_bound": 1352,
+          "lower_bound_basis": "R11 degree-matched separation",
+          "constructive_upper_bound": 1472,
+          "instantiated_layout_symbols": 1472,
+          "width_histogram": {
+            "1": 6,
+            "2": 46,
+            "3": 458
+          },
+          "peak": 3,
+          "discounted_leaf_count": 22,
+          "discounted_leaf_sites": [
+            12,
+            16,
+            21,
+            26,
+            31,
+            36,
+            41,
+            56,
+            61,
+            66,
+            71,
+            76,
+            81,
+            86,
+            101,
+            106,
+            111,
+            116,
+            121,
+            126,
+            131,
+            167
+          ],
+          "matrix_columns": 320,
+          "matrix_sha256": "af26bc4254ed290bde9bc4b7c79d0e0f35fb0af9dac2ea429828d2eb5e61fde1",
+          "matrix_file": "t3-high.json.gz",
+          "generation": {
+            "milliseconds": [
+              146.227537,
+              151.252665,
+              149.533262,
+              144.14597,
+              148.148676,
+              146.651373,
+              146.814589,
+              150.865466,
+              147.560458,
+              145.424268,
+              151.012497,
+              145.232929,
+              148.487502,
+              147.883024,
+              145.121226,
+              147.202628,
+              175.681242,
+              150.801362,
+              149.422126,
+              149.64839,
+              146.211085
+            ],
+            "median_ms": 147.883024,
+            "min_ms": 144.14597,
+            "max_ms": 175.681242
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 510
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "4": {
+                "authorized": 71573,
+                "unauthorized": 170692
+              }
+            },
+            "all_forbidden_quartets": 170692,
+            "all_quartets_authorized_only_here": 69690,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": false,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 510,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 170692,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 864,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 86370152,
+            "five_coalitions_covered_by_boundary": 281921956602,
+            "seconds": 73.55801046100169
+          }
+        },
+        "low": {
+          "side": "low",
+          "proven_lower_bound": 1098,
+          "lower_bound_basis": "forest vertex cover",
+          "constructive_upper_bound": 1348,
+          "instantiated_layout_symbols": 1348,
+          "width_histogram": {
+            "1": 6,
+            "2": 170,
+            "3": 334
+          },
+          "peak": 3,
+          "discounted_leaf_count": 84,
+          "discounted_leaf_sites": [
+            27,
+            29,
+            31,
+            33,
+            34,
+            36,
+            38,
+            39,
+            41,
+            43,
+            44,
+            46,
+            48,
+            49,
+            51,
+            53,
+            54,
+            56,
+            58,
+            59,
+            61,
+            63,
+            64,
+            66,
+            68,
+            69,
+            71,
+            73,
+            74,
+            76,
+            78,
+            80,
+            81,
+            83,
+            85,
+            86,
+            88,
+            90,
+            91,
+            93,
+            95,
+            96,
+            98,
+            100,
+            101,
+            103,
+            105,
+            106,
+            108,
+            110,
+            111,
+            113,
+            115,
+            116,
+            118,
+            120,
+            121,
+            123,
+            125,
+            126,
+            128,
+            130,
+            131,
+            133,
+            135,
+            136,
+            138,
+            140,
+            141,
+            143,
+            145,
+            146,
+            148,
+            150,
+            151,
+            153,
+            155,
+            156,
+            158,
+            160,
+            161,
+            163,
+            165,
+            167
+          ],
+          "matrix_columns": 258,
+          "matrix_sha256": "71fd3561860e3c37d6f47efaf124b74e25eb99e1ed8359c7facf92f7440abfd8",
+          "matrix_file": "t3-low.json.gz",
+          "generation": {
+            "milliseconds": [
+              110.646971,
+              110.429223,
+              110.566755,
+              109.957383,
+              110.294014,
+              112.031142,
+              112.318234,
+              116.949948,
+              112.452005,
+              110.359523,
+              110.720652,
+              110.446247,
+              115.664233,
+              111.165931,
+              110.16275,
+              112.799635,
+              118.806351,
+              111.55257,
+              115.883673,
+              116.354305,
+              110.300587
+            ],
+            "median_ms": 111.165931,
+            "min_ms": 109.957383,
+            "max_ms": 118.806351
+          },
+          "rank_audit": {
+            "counts_by_size": {
+              "0": {
+                "authorized": 0,
+                "unauthorized": 1
+              },
+              "1": {
+                "authorized": 0,
+                "unauthorized": 510
+              },
+              "2": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "3": {
+                "authorized": 0,
+                "unauthorized": 512
+              },
+              "4": {
+                "authorized": 71577,
+                "unauthorized": 170692
+              }
+            },
+            "all_forbidden_quartets": 170692,
+            "all_quartets_authorized_only_here": 69690,
+            "explicit_quartet_authorized_only_here": [
+              0,
+              2,
+              6,
+              7
+            ],
+            "all_coalitions_below_four": false,
+            "dense_cross_checks": 513,
+            "stratified_sample_before_union": {
+              "size_0": 1,
+              "size_1": 510,
+              "size_2": 512,
+              "size_3": 512,
+              "all_forbidden_quartets": 170692,
+              "authorized_global": 512,
+              "authorized_near_each_branch": 864,
+              "authorized_mixed_core_exterior": 512
+            },
+            "five_boundary_extensions_visited": 86370152,
+            "five_coalitions_covered_by_boundary": 281921956602,
+            "seconds": 71.485553874998
+          }
+        }
+      },
+      "proved_optimum_gap_lower_bound": 4,
+      "instantiated_layout_gap": 124
+    }
+  ]
+}

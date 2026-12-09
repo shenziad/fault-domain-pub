@@ -1,0 +1,828 @@
+{
+  "matched_rootward": [
+    {
+      "key_batch": 1,
+      "edges": 4,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 256,
+          "median": 256.0,
+          "max": 256,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -12,
+          "median": 7.0,
+          "max": 36,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 256,
+          "median": 256.0,
+          "max": 256,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 244,
+          "median": 263.0,
+          "max": 292,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": -291.9461419999998,
+          "median": -40.64854300000002,
+          "max": 803.2682670000002,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": -5.0446759999999955,
+          "median": 2.8843735000000024,
+          "max": 141.610608,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 1,
+      "edges": 8,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 768,
+          "median": 768.0,
+          "max": 768,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -15,
+          "median": -9.0,
+          "max": 23,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 768,
+          "median": 768.0,
+          "max": 768,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 753,
+          "median": 759.0,
+          "max": 791,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": -324.9202210000001,
+          "median": 9.174529500000062,
+          "max": 275.8401649999996,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": -18.483995000000007,
+          "median": 5.843700500000004,
+          "max": 17.719884000000008,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 1,
+      "edges": 12,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 1280,
+          "median": 1280.0,
+          "max": 1280,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -23,
+          "median": 0.5,
+          "max": 34,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 1280,
+          "median": 1280.0,
+          "max": 1280,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 1257,
+          "median": 1280.5,
+          "max": 1314,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": -2230.6196390000005,
+          "median": 33.558993999999984,
+          "max": 228.873646,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": -93.85314699999999,
+          "median": -1.0395929999999964,
+          "max": 4.812412999999992,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 4,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 8192,
+          "median": 8192.0,
+          "max": 8192,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -25,
+          "median": 3.5,
+          "max": 27,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 8192,
+          "median": 8192.0,
+          "max": 8192,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 8167,
+          "median": 8195.5,
+          "max": 8219,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": -1062.8193520000004,
+          "median": 21.82402250000007,
+          "max": 657.0693290000008,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": -323.946309,
+          "median": 1.6715269999999975,
+          "max": 189.72686,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 8,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 24576,
+          "median": 24576.0,
+          "max": 24576,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -12,
+          "median": -4.5,
+          "max": 42,
+          "positive": 1,
+          "negative": 3,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 24576,
+          "median": 24576.0,
+          "max": 24576,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 24564,
+          "median": 24571.5,
+          "max": 24618,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": 25.451246999999967,
+          "median": 49.82585900000004,
+          "max": 733.1189770000001,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": -5.759797999999989,
+          "median": 25.03370750000002,
+          "max": 75.050917,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "key_batch": 32,
+      "edges": 12,
+      "pairs": 4,
+      "rootward_minus_exact": {
+        "tls_data_bytes": {
+          "min": 40960,
+          "median": 40960.0,
+          "max": 40960,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_handshake_bytes": {
+          "min": -15,
+          "median": 4.5,
+          "max": 40,
+          "positive": 2,
+          "negative": 2,
+          "zero": 0
+        },
+        "share_payload_bytes": {
+          "min": 40960,
+          "median": 40960.0,
+          "max": 40960,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "tls_total_bytes": {
+          "min": 40945,
+          "median": 40964.5,
+          "max": 41000,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "full_ms": {
+          "min": -49.89298899999994,
+          "median": 358.52041750000035,
+          "max": 2415.1636320000002,
+          "positive": 3,
+          "negative": 1,
+          "zero": 0
+        },
+        "redistribute_ms": {
+          "min": 10.556758000000002,
+          "median": 127.07277349999998,
+          "max": 347.604471,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    }
+  ],
+  "capacity": [
+    {
+      "layout": "exact",
+      "edges": 4,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 33,
+      "steady_symbols_total": 72,
+      "staged_symbols_total": 120,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 96,
+      "staged_peak_raw_bytes": 128,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33532,
+            "median": 34798.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29104,
+            "median": 29150.0,
+            "max": 29172
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33532,
+            "median": 34798.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29108,
+            "median": 29150.0,
+            "max": 29172
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 4,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 33,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 144,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 3,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 3,
+      "steady_peak_raw_bytes": 64,
+      "staged_peak_raw_bytes": 96,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33584,
+            "median": 34784.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29120,
+            "median": 29150.0,
+            "max": 29172
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33584,
+            "median": 34786.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29120,
+            "median": 29150.0,
+            "max": 29172
+          }
+        }
+      }
+    },
+    {
+      "layout": "exact",
+      "edges": 8,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 21,
+      "steady_symbols_total": 92,
+      "staged_symbols_total": 164,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 6,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 96,
+      "staged_peak_raw_bytes": 192,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33536,
+            "median": 34798.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29104,
+            "median": 29136.0,
+            "max": 29168
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33536,
+            "median": 34798.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29108,
+            "median": 29136.0,
+            "max": 29168
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 8,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 21,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 192,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 4,
+      "steady_peak_raw_bytes": 64,
+      "staged_peak_raw_bytes": 128,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33588,
+            "median": 34804.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29140.0,
+            "max": 29168
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33588,
+            "median": 34804.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29140.0,
+            "max": 29168
+          }
+        }
+      }
+    },
+    {
+      "layout": "exact",
+      "edges": 12,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 9,
+      "steady_symbols_total": 112,
+      "staged_symbols_total": 204,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 6,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 96,
+      "staged_peak_raw_bytes": 192,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33544,
+            "median": 34814.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29156,
+            "median": 29182.0,
+            "max": 29196
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33548,
+            "median": 34814.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29160,
+            "median": 29182.0,
+            "max": 29196
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 12,
+      "key_batch": 1,
+      "repetitions": 4,
+      "exterior_signers": 9,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 192,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 4,
+      "steady_peak_raw_bytes": 64,
+      "staged_peak_raw_bytes": 128,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 33588,
+            "median": 34804.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29160,
+            "median": 29182.0,
+            "max": 29196
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 33588,
+            "median": 34804.0,
+            "max": 35544
+          },
+          "median_exterior_signer": {
+            "min": 29160,
+            "median": 29182.0,
+            "max": 29196
+          }
+        }
+      }
+    },
+    {
+      "layout": "exact",
+      "edges": 4,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 33,
+      "steady_symbols_total": 72,
+      "staged_symbols_total": 120,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 3072,
+      "staged_peak_raw_bytes": 4096,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34036,
+            "median": 35078.0,
+            "max": 35756
+          },
+          "median_exterior_signer": {
+            "min": 29124,
+            "median": 29162.0,
+            "max": 29180
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34036,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29124,
+            "median": 29162.0,
+            "max": 29180
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 4,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 33,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 144,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 3,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 3,
+      "steady_peak_raw_bytes": 2048,
+      "staged_peak_raw_bytes": 3072,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34176,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29140,
+            "median": 29160.0,
+            "max": 29180
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34180,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29140,
+            "median": 29160.0,
+            "max": 29180
+          }
+        }
+      }
+    },
+    {
+      "layout": "exact",
+      "edges": 8,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 21,
+      "steady_symbols_total": 92,
+      "staged_symbols_total": 164,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 6,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 3072,
+      "staged_peak_raw_bytes": 6144,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34056,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29154.0,
+            "max": 29180
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34040,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29154.0,
+            "max": 29180
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 8,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 21,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 192,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 4,
+      "steady_peak_raw_bytes": 2048,
+      "staged_peak_raw_bytes": 4096,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34292,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29154.0,
+            "max": 29180
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34292,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29112,
+            "median": 29154.0,
+            "max": 29180
+          }
+        }
+      }
+    },
+    {
+      "layout": "exact",
+      "edges": 12,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 9,
+      "steady_symbols_total": 112,
+      "staged_symbols_total": 204,
+      "steady_peak_symbols": 3,
+      "staged_peak_symbols": 6,
+      "exterior_steady_peak_symbols": 1,
+      "exterior_staged_peak_symbols": 2,
+      "steady_peak_raw_bytes": 3072,
+      "staged_peak_raw_bytes": 6144,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34172,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29168,
+            "median": 29192.0,
+            "max": 29204
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34176,
+            "median": 35078.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29168,
+            "median": 29192.0,
+            "max": 29204
+          }
+        }
+      }
+    },
+    {
+      "layout": "peak2",
+      "edges": 12,
+      "key_batch": 32,
+      "repetitions": 4,
+      "exterior_signers": 9,
+      "steady_symbols_total": 96,
+      "staged_symbols_total": 192,
+      "steady_peak_symbols": 2,
+      "staged_peak_symbols": 4,
+      "exterior_steady_peak_symbols": 2,
+      "exterior_staged_peak_symbols": 4,
+      "steady_peak_raw_bytes": 2048,
+      "staged_peak_raw_bytes": 4096,
+      "process_rss_kib": {
+        "staged": {
+          "max_signer": {
+            "min": 34336,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29168,
+            "median": 29192.0,
+            "max": 29204
+          }
+        },
+        "retained": {
+          "max_signer": {
+            "min": 34336,
+            "median": 35076.0,
+            "max": 35740
+          },
+          "median_exterior_signer": {
+            "min": 29168,
+            "median": 29192.0,
+            "max": 29204
+          }
+        }
+      }
+    }
+  ]
+}

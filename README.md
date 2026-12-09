@@ -1,5 +1,15 @@
 # Reproduction artifact
 
+## R12 preprint artifact
+
+For *The Cost of Overlap: Exact Storage in Linear Secret Sharing for
+Fault-Domain Policies*, see [the R12 reproduction guide](r12/README.md).
+It covers the additional matched-tree comparisons, branching-tree and
+path deployment checks, and editable diagrams. The original proof
+and deployment inputs remain at the repository root.
+
+## Original proof and deployment artifact
+
 This artifact accompanies *Linear Secret Sharing for Overlapping Fault
 Domains: Exact Path Costs and a Separation for Degree-Matched Trees*.
 It contains the rank certificates, matrix inputs, and synthetic testbed

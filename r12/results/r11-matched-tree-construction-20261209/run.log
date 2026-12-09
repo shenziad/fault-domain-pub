@@ -1,0 +1,9 @@
+1 [('high', 492, 18.69), ('low', 452, 14.01)]
+2 [('high', 982, 70.55), ('low', 900, 53.64)]
+3 [('high', 1472, 147.88), ('low', 1348, 111.17)]
+2 low rank audit passed 28.2 seconds
+2 high rank audit passed 29.07 seconds
+3 low rank audit passed 71.49 seconds
+3 high rank audit passed 73.56 seconds
+1 low rank audit passed 74.24 seconds
+1 high rank audit passed 76.24 seconds

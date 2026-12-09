@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="components" id="components">
+    <mxGraphModel page="1" pageWidth="900" pageHeight="212" grid="0" arrows="1" shadow="0" math="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="opacity=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="1" y="1" width="898" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Two independent one-edge cores" style="text;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;align=left;fontFamily=Helvetica;fontSize=18;fontColor=#172b40;fontStyle=1;spacing=0;">
+          <mxGeometry x="18" y="9" width="420" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="Site" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf3f8;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="18" y="55" width="66" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Site" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf3f8;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="132" y="55" width="66" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6" edge="1" parent="1" style="html=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#a85621;strokeWidth=2;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="75" as="sourcePoint" />
+            <mxPoint x="130" y="75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="Core A · +7 symbols" style="text;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;align=center;fontFamily=Helvetica;fontSize=18;fontColor=#172b40;fontStyle=0;spacing=0;">
+          <mxGeometry x="18" y="101" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="8" edge="1" parent="1" style="html=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#5a6a78;strokeWidth=2;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="108" y="133" as="sourcePoint" />
+            <mxPoint x="108" y="152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="Site" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf3f8;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="230" y="55" width="66" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="Site" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf3f8;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="344" y="55" width="66" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" style="html=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#a85621;strokeWidth=2;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="298" y="75" as="sourcePoint" />
+            <mxPoint x="342" y="75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="Core B · +7 symbols" style="text;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;align=center;fontFamily=Helvetica;fontSize=18;fontColor=#172b40;fontStyle=0;spacing=0;">
+          <mxGeometry x="230" y="101" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" style="html=1;rounded=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#5a6a78;strokeWidth=2;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="133" as="sourcePoint" />
+            <mxPoint x="320" y="152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="A mixed 2+2 quartet can recover" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e6f3ef;strokeColor=#007b72;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="18" y="154" width="392" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" style="html=1;rounded=0;startArrow=none;endArrow=none;endFill=1;strokeColor=#c3cdd5;strokeWidth=2;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="438" y="10" as="sourcePoint" />
+            <mxPoint x="438" y="196" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="Exact excess storage" style="text;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;align=left;fontFamily=Helvetica;fontSize=18;fontColor=#172b40;fontStyle=1;spacing=0;">
+          <mxGeometry x="465" y="10" width="420" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="Unit-width baseline" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf3f8;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="466" y="65" width="215" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="+7" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e6f3ef;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="681" y="65" width="91" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" value="+7" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f9eee5;strokeColor=#c3cdd5;fontFamily=Helvetica;fontColor=#172b40;fontSize=18;spacing=5;">
+          <mxGeometry x="772" y="65" width="91" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" vertex="1" value="&lt;b&gt;Total = &lt;i&gt;n&lt;/i&gt; + 14 symbols&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;verticalAlign=middle;align=left;fontFamily=Helvetica;fontSize=22;fontColor=#172b40;fontStyle=0;spacing=0;">
+          <mxGeometry x="466" y="125" width="397" height="49" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
