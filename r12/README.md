@@ -28,4 +28,35 @@ The archived traces use disposable test keys in a single-host kind cluster. They
 
 ## Figure sources
 
-The `.drawio` files use native editable cells. The matching PDF files were exported using draw.io Desktop. To regenerate the XML geometry, copy `make_figures.py` alongside the `figures/` directory and run it with Python. To re-export after editing, use draw.io Desktop's export command or open the file in draw.io and export a cropped PDF.
+[Open all ten diagrams](figures/R12-figures.drawio) in draw.io Desktop, or choose one of the individual files below. Each page separates the labels from the geometry. Hide the **Labels** layer to inspect the drawing without text. Keep the **Print area** layer to preserve the margins. The combined document and the individual files are separate copies.
+
+| Figure | Editable source | Vector PDF |
+| --- | --- | --- |
+| 1 | [Domain membership and recovery](figures/overview.drawio) | [PDF](figures/overview.pdf) |
+| 2 | [Mask cancellation](figures/masks.drawio) | [PDF](figures/masks.pdf) |
+| 3 | [Mixed recovery](figures/components.drawio) | [PDF](figures/components.pdf) |
+| 4 | [Path windows](figures/path.drawio) | [PDF](figures/path.pdf) |
+| 5 | [Degree-matched trees](figures/trees.drawio) | [PDF](figures/trees.pdf) |
+| 6 | [Bounds and realized storage](figures/matched-costs.drawio) | [PDF](figures/matched-costs.pdf) |
+| 7 | [Path storage](figures/storage.drawio) | [PDF](figures/storage.pdf) |
+| 8 | [Redistribution](figures/transfer.drawio) | [PDF](figures/transfer.pdf) |
+| 9 | [Activation order](figures/timeline.drawio) | [PDF](figures/timeline.pdf) |
+| 10 | [Vector frontier](figures/frontier.drawio) | [PDF](figures/frontier.pdf) |
+
+Figure 5 draws both 56-site cores from the archived 174-signer matrices. The solid bars in Figure 6 give lower bounds on the gap between optima. The hatched bars compare the two instantiated layouts. Figures 7 and 8 use the original 48-signer path experiment.
+
+From the repository root, verify the editable XML without writing files, then optionally rebuild a separate copy.
+
+```sh
+python3 r12/make_figures.py --check
+python3 r12/make_figures.py --output rebuilt-figures
+```
+
+The script uses the Python standard library and the data in this checkout. Running without options rewrites the draw.io files in `r12/figures/`. To export an edited diagram, use a cropped vector PDF. The supplied PDFs were exported with draw.io Desktop 32.8.0 using Arial and Times New Roman, then converted to PDF 1.5 with Ghostscript 10.02.1. For example, after generating the separate copy, export Figure 1 with these commands.
+
+```sh
+drawio --export --format pdf --crop --border 2 --output rebuilt-figures/raw.pdf rebuilt-figures/overview.drawio
+gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=pdfwrite -dAutoRotatePages=/None -dCompatibilityLevel=1.5 -dEmbedAllFonts=true -dSubsetFonts=true -sOutputFile=rebuilt-figures/overview.pdf rebuilt-figures/raw.pdf
+```
+
+The XML check is byte-for-byte. PDF export metadata, fonts and tool versions can affect the resulting PDF bytes. The PDF hashes in `SHA256SUMS` identify the files supplied with this revision.
